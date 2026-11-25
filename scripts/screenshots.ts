@@ -9,6 +9,7 @@ async function shot(name: string, opts: { mobile: boolean; lang: "en" | "zh"; sa
   await ctx.addInitScript((l) => localStorage.setItem("gc.lang", l), opts.lang);
   const page = await ctx.newPage();
   await page.goto(base);
+  await page.waitForTimeout(500); // let the stored language apply and the toggle transition finish
   if (opts.sample) {
     await page.locator(`[data-sample="${opts.sample}"]`).click();
     await page.waitForSelector("#verdict-title", { timeout: 30_000 });

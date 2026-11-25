@@ -333,10 +333,10 @@ function NextSteps({ band, lang, t }: { band: Band; lang: Lang; t: T }) {
                 <a
                   href={h}
                   {...(s.href === "tel" ? {} : { target: "_blank", rel: "noopener noreferrer" })}
-                  className="inline-flex items-center gap-1.5 font-medium text-ink underline decoration-line underline-offset-4 hover:decoration-ink"
+                  className="font-medium text-ink underline decoration-line underline-offset-4 hover:decoration-ink"
                 >
                   {s[lang]}
-                  <Icon name={s.href === "tel" ? "phone" : "external"} size={14} />
+                  <Icon name={s.href === "tel" ? "phone" : "external"} size={14} className="ml-1.5 inline-block align-[-2px]" />
                 </a>
               ) : (
                 <span>{s[lang]}</span>

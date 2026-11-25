@@ -1,10 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { IBM_Plex_Mono, Inter, Noto_Sans_TC } from "next/font/google";
+import { IBM_Plex_Mono, Inter } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
-// CJK font is large; let the browser fetch only the unicode ranges it needs.
-const notoTC = Noto_Sans_TC({ variable: "--font-noto-tc", weight: ["400", "500", "700"], preload: false, display: "swap" });
 const plexMono = IBM_Plex_Mono({ variable: "--font-plex-mono", weight: ["400", "500"], subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
@@ -22,7 +20,7 @@ export const viewport: Viewport = { themeColor: "#f7f5f0" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${inter.variable} ${notoTC.variable} ${plexMono.variable} antialiased`}>
+    <html lang="en" className={`${inter.variable} ${plexMono.variable} antialiased`}>
       <body className="min-h-dvh">{children}</body>
     </html>
   );

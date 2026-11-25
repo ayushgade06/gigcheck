@@ -21,7 +21,8 @@
   --color-low: #067647;
   --color-low-bg: #dcfae6;
 
-  --font-sans: var(--font-inter), var(--font-noto-tc), ui-sans-serif, system-ui, sans-serif;
+  /* CJK uses the system font every HK device already has; a CJK web font costs ~110 KB of CSS plus MBs of glyphs. */
+  --font-sans: var(--font-inter), "PingFang HK", "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", monospace;
 
   --radius-sheet: 14px;
