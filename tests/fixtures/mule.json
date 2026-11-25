@@ -1,0 +1,85 @@
+{
+  "recorded": "2026-11-25T14:44:06.928Z",
+  "promptVersion": "v2",
+  "latencyMs": 6766,
+  "sampleId": "mule",
+  "text": "Hi! 想搵份 easy money 兼職? We are hiring \"payment assistants\" for our trading company. HK$800/day, no experience needed, no interview.\n\nJust lend us your bank account to receive customer payments, then transfer them to the company by FPS. 每日只需30分鐘.\n\nA refundable deposit of HK$300 is needed for your work phone. Send a photo of your HKID + bank card and start today. Add me on Telegram @payjob_demo 名額有限!",
+  "extraction": {
+    "is_offer": true,
+    "employer": {
+      "kind": "company",
+      "name": null,
+      "has_registration_or_address": false,
+      "contact_channels": [
+        "Telegram @payjob_demo"
+      ]
+    },
+    "pay": {
+      "amount": 800,
+      "currency": "HKD",
+      "unit": "day",
+      "hours_per_unit": 0.5,
+      "units_per_week": null
+    },
+    "hours": {
+      "paid_hours_per_week": null,
+      "unpaid_hours_per_week": null,
+      "trips_per_week": null,
+      "commute_minutes_round_trip": null
+    },
+    "costs": {
+      "upfront_fee_hkd": 300,
+      "transport_hkd_per_trip": null,
+      "other_costs_hkd_per_week": null,
+      "platform_fee_percent": null
+    },
+    "skills_required": "none",
+    "signals": [
+      {
+        "rule_id": "ACCOUNT_LENDING",
+        "quote": "Just lend us your bank account to receive customer payments, then transfer them to the company by FPS."
+      },
+      {
+        "rule_id": "ADVANCE_FEE",
+        "quote": "A refundable deposit of HK$300 is needed for your work phone."
+      },
+      {
+        "rule_id": "PERSONAL_DATA",
+        "quote": "Send a photo of your HKID + bank card"
+      },
+      {
+        "rule_id": "TOO_GOOD_PAY",
+        "quote": "HK$800/day, no experience needed"
+      },
+      {
+        "rule_id": "TOO_GOOD_PAY",
+        "quote": "想搵份 easy money 兼職?"
+      },
+      {
+        "rule_id": "RUSHED_HIRING",
+        "quote": "no interview"
+      },
+      {
+        "rule_id": "RUSHED_HIRING",
+        "quote": "start today"
+      },
+      {
+        "rule_id": "OFF_PLATFORM",
+        "quote": "Add me on Telegram @payjob_demo"
+      },
+      {
+        "rule_id": "URGENCY",
+        "quote": "名額有限!"
+      },
+      {
+        "rule_id": "VAGUE_EMPLOYER",
+        "quote": "our trading company"
+      }
+    ]
+  },
+  "model": "claude-opus-5-5",
+  "inputTokens": 171,
+  "outputTokens": 615,
+  "cacheReadTokens": 0,
+  "cacheWriteTokens": 3272
+}

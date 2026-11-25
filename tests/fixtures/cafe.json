@@ -1,0 +1,44 @@
+{
+  "recorded": "2026-11-25T14:44:16.091Z",
+  "promptVersion": "v2",
+  "latencyMs": 2239,
+  "sampleId": "cafe",
+  "text": "Part-time barista wanted at Harbour Bean Café (Sai Wan Ho, demo listing). HK$60/hour, 12–16 hours a week, mostly weekend shifts.\n\nTraining is given during paid shifts. MPF and a written contract are provided, and wages are paid monthly by bank transfer.\n\nEmail your CV; shortlisted candidates will be invited to a short interview and a paid trial shift.",
+  "extraction": {
+    "is_offer": true,
+    "employer": {
+      "kind": "company",
+      "name": "Harbour Bean Café",
+      "has_registration_or_address": true,
+      "contact_channels": [
+        "email"
+      ]
+    },
+    "pay": {
+      "amount": 60,
+      "currency": "HKD",
+      "unit": "hour",
+      "hours_per_unit": null,
+      "units_per_week": null
+    },
+    "hours": {
+      "paid_hours_per_week": 12,
+      "unpaid_hours_per_week": null,
+      "trips_per_week": null,
+      "commute_minutes_round_trip": null
+    },
+    "costs": {
+      "upfront_fee_hkd": null,
+      "transport_hkd_per_trip": null,
+      "other_costs_hkd_per_week": null,
+      "platform_fee_percent": null
+    },
+    "skills_required": "unknown",
+    "signals": []
+  },
+  "model": "claude-opus-5-5",
+  "inputTokens": 150,
+  "outputTokens": 242,
+  "cacheReadTokens": 3272,
+  "cacheWriteTokens": 0
+}

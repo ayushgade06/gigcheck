@@ -1,0 +1,115 @@
+[
+  {
+    "id": "b01-licence-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "TOO_GOOD_PAY",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 4244
+  },
+  {
+    "id": "b02-rebate-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "TASK_COMMISSION",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 3571
+  },
+  {
+    "id": "b03-model-mixed",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "TOO_GOOD_PAY",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 3686
+  },
+  {
+    "id": "b04-credit-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "BORROW_MONEY",
+      "TOO_GOOD_PAY",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 3150
+  },
+  {
+    "id": "b05-doj-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "IMPERSONATION",
+      "URGENCY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 3240
+  },
+  {
+    "id": "b06-usdc-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "TASK_COMMISSION",
+      "CRYPTO_GIFTCARD",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 3262
+  },
+  {
+    "id": "b07-coach-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 3151
+  },
+  {
+    "id": "b08-homework-zh",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 2244
+  },
+  {
+    "id": "b09-video-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 2340
+  },
+  {
+    "id": "b10-expo-mixed",
+    "expected": "LOW",
+    "band": "CAUTION",
+    "rules": [
+      "VAGUE_EMPLOYER",
+      "URGENCY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 3524
+  }
+]

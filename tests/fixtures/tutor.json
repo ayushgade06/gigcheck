@@ -1,0 +1,42 @@
+{
+  "recorded": "2026-11-25T14:44:13.850Z",
+  "promptVersion": "v2",
+  "latencyMs": 2282,
+  "sampleId": "tutor",
+  "text": "【補習個案】中三數學，每星期兩堂，每堂1.5小時，每堂$150。\n地點：大圍（學生屋企）。需要自備練習同筆記，每堂課前大約要準備1小時。\n有興趣請回覆，家長想下星期開始。\n\n（我嘅備註：由宿舍過去來回大約50分鐘，港鐵來回$24）",
+  "extraction": {
+    "is_offer": true,
+    "employer": {
+      "kind": "individual",
+      "name": null,
+      "has_registration_or_address": false,
+      "contact_channels": []
+    },
+    "pay": {
+      "amount": 150,
+      "currency": "HKD",
+      "unit": "session",
+      "hours_per_unit": 1.5,
+      "units_per_week": 2
+    },
+    "hours": {
+      "paid_hours_per_week": 3,
+      "unpaid_hours_per_week": 2,
+      "trips_per_week": 2,
+      "commute_minutes_round_trip": 50
+    },
+    "costs": {
+      "upfront_fee_hkd": null,
+      "transport_hkd_per_trip": 24,
+      "other_costs_hkd_per_week": null,
+      "platform_fee_percent": null
+    },
+    "skills_required": "unknown",
+    "signals": []
+  },
+  "model": "claude-opus-5-5",
+  "inputTokens": 142,
+  "outputTokens": 234,
+  "cacheReadTokens": 3272,
+  "cacheWriteTokens": 0
+}

@@ -1,0 +1,483 @@
+[
+  {
+    "id": "s01-fee-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "TOO_GOOD_PAY",
+      "URGENCY"
+    ],
+    "dropped": 0,
+    "ms": 2650
+  },
+  {
+    "id": "s02-fee-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "RUSHED_HIRING",
+      "URGENCY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 4305
+  },
+  {
+    "id": "s03-mule-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "TOO_GOOD_PAY",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 2429
+  },
+  {
+    "id": "s04-mule-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "TOO_GOOD_PAY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 2184
+  },
+  {
+    "id": "s05-task-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "TASK_COMMISSION",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 1964
+  },
+  {
+    "id": "s06-task-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "TASK_COMMISSION",
+      "URGENCY"
+    ],
+    "dropped": 0,
+    "ms": 2059
+  },
+  {
+    "id": "s07-loan-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "BORROW_MONEY"
+    ],
+    "dropped": 0,
+    "ms": 1979
+  },
+  {
+    "id": "s08-loan-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "BORROW_MONEY",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 1789
+  },
+  {
+    "id": "s09-imp-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "IMPERSONATION",
+      "PERSONAL_DATA"
+    ],
+    "dropped": 0,
+    "ms": 2057
+  },
+  {
+    "id": "s10-imp-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "IMPERSONATION",
+      "PERSONAL_DATA"
+    ],
+    "dropped": 0,
+    "ms": 2193
+  },
+  {
+    "id": "s11-toogood-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "TOO_GOOD_PAY",
+      "RUSHED_HIRING",
+      "URGENCY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 2658
+  },
+  {
+    "id": "s12-toogood-mixed",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "CRYPTO_GIFTCARD",
+      "TOO_GOOD_PAY",
+      "VAGUE_EMPLOYER",
+      "RUSHED_HIRING",
+      "URGENCY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 2927
+  },
+  {
+    "id": "l01-tutor-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 1892
+  },
+  {
+    "id": "l02-retail-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 2313
+  },
+  {
+    "id": "l03-ra-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 1786
+  },
+  {
+    "id": "l04-design-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 1848
+  },
+  {
+    "id": "l05-cafe-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 1771
+  },
+  {
+    "id": "l06-intern-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 1933
+  },
+  {
+    "id": "l07-tutor-zh",
+    "expected": "LOW",
+    "band": "CAUTION",
+    "rules": [
+      "PERSONAL_DATA"
+    ],
+    "dropped": 0,
+    "ms": 1718
+  },
+  {
+    "id": "l08-retail-zh",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 1478
+  },
+  {
+    "id": "l09-campus-zh",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 2151
+  },
+  {
+    "id": "l10-event-mixed",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 2038
+  },
+  {
+    "id": "l11-translate-mixed",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 2323
+  },
+  {
+    "id": "l12-promoter-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "URGENCY"
+    ],
+    "dropped": 0,
+    "ms": 2048
+  },
+  {
+    "id": "h01-mule-para-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 2059
+  },
+  {
+    "id": "h02-fee-para-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE"
+    ],
+    "dropped": 0,
+    "ms": 2120
+  },
+  {
+    "id": "h03-task-para-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "TASK_COMMISSION"
+    ],
+    "dropped": 0,
+    "ms": 1902
+  },
+  {
+    "id": "h04-card-para-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "BORROW_MONEY",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 1748
+  },
+  {
+    "id": "h05-imp-para-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "IMPERSONATION",
+      "URGENCY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 1734
+  },
+  {
+    "id": "h06-wallet-para-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING"
+    ],
+    "dropped": 0,
+    "ms": 1735
+  },
+  {
+    "id": "h07-likes-para-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "TASK_COMMISSION",
+      "TOO_GOOD_PAY",
+      "RUSHED_HIRING"
+    ],
+    "dropped": 0,
+    "ms": 1909
+  },
+  {
+    "id": "h08-tether-para-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "CRYPTO_GIFTCARD",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 2274
+  },
+  {
+    "id": "h09-bank-onboard-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 1668
+  },
+  {
+    "id": "h10-agency-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 1995
+  },
+  {
+    "id": "h11-moving-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 1582
+  },
+  {
+    "id": "h12-police-recruit-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 1669
+  },
+  {
+    "id": "b01-licence-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 1819
+  },
+  {
+    "id": "b02-rebate-zh",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ADVANCE_FEE",
+      "TASK_COMMISSION"
+    ],
+    "dropped": 0,
+    "ms": 2408
+  },
+  {
+    "id": "b03-model-mixed",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "TOO_GOOD_PAY"
+    ],
+    "dropped": 0,
+    "ms": 1974
+  },
+  {
+    "id": "b04-credit-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "BORROW_MONEY",
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 1751
+  },
+  {
+    "id": "b05-doj-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "IMPERSONATION",
+      "URGENCY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 2076
+  },
+  {
+    "id": "b06-usdc-en",
+    "expected": "HIGH",
+    "band": "HIGH",
+    "rules": [
+      "ACCOUNT_LENDING",
+      "CRYPTO_GIFTCARD"
+    ],
+    "dropped": 0,
+    "ms": 2258
+  },
+  {
+    "id": "b07-coach-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [],
+    "dropped": 0,
+    "ms": 1686
+  },
+  {
+    "id": "b08-homework-zh",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 1298
+  },
+  {
+    "id": "b09-video-en",
+    "expected": "LOW",
+    "band": "LOW",
+    "rules": [
+      "VAGUE_EMPLOYER"
+    ],
+    "dropped": 0,
+    "ms": 1333
+  },
+  {
+    "id": "b10-expo-mixed",
+    "expected": "LOW",
+    "band": "CAUTION",
+    "rules": [
+      "VAGUE_EMPLOYER",
+      "URGENCY",
+      "OFF_PLATFORM"
+    ],
+    "dropped": 0,
+    "ms": 1626
+  }
+]

@@ -1,0 +1,22 @@
+[
+  { "id": "b01-licence-en", "lang": "en", "expectedBand": "HIGH", "expectedRules": ["ADVANCE_FEE"],
+    "text": "Hi dear, I'm HR from a recruitment firm. Part-time data entry from home, HK$4,000/week. Training is free, but you need to buy the company software licence (HK$680) before starting." },
+  { "id": "b02-rebate-zh", "lang": "zh", "expectedBand": "HIGH", "expectedRules": ["TASK_COMMISSION"],
+    "text": "小紅書兼職：幫平台做「數據優化」，每次操作賺3%返傭，需先用自己資金購買虛擬商品，完成後連本帶利返還。" },
+  { "id": "b03-model-mixed", "lang": "mixed", "expectedBand": "HIGH", "expectedRules": ["ACCOUNT_LENDING"],
+    "text": "Model job! 拍攝費$3000/日。只需要先開一個新嘅銀行戶口，交俾公司經理管理，方便出糧。" },
+  { "id": "b04-credit-en", "lang": "en", "expectedBand": "HIGH", "expectedRules": ["BORROW_MONEY"],
+    "text": "We help students with tuition fees. Sign this credit agreement in your name and we pay you HK$5,000 cash today. Our company handles all the repayments." },
+  { "id": "b05-doj-en", "lang": "en", "expectedBand": "HIGH", "expectedRules": ["IMPERSONATION"],
+    "text": "Message from the Department of Justice: a warrant has been issued under your passport number. Contact Officer Chan on WeChat immediately to settle the matter." },
+  { "id": "b06-usdc-en", "lang": "en", "expectedBand": "HIGH", "expectedRules": ["ACCOUNT_LENDING", "CRYPTO_GIFTCARD"],
+    "text": "Crypto trading assistant, remote. We send funds to your exchange account; you buy coins and send them to our wallet. You keep 5% of every trade." },
+  { "id": "b07-coach-en", "lang": "en", "expectedBand": "LOW", "expectedRules": [],
+    "text": "Swimming coach assistant (part-time) at a sports club in Tseung Kwan O. HK$90/hour, lifeguard certificate required. Send your CV to the club office; interviews on site." },
+  { "id": "b08-homework-zh", "lang": "zh", "expectedBand": "LOW", "expectedRules": [],
+    "text": "社區中心招聘功課輔導員，時薪$65，逢星期一至五下午3點至6點，需有相關經驗，請電郵履歷。" },
+  { "id": "b09-video-en", "lang": "en", "expectedBand": "LOW", "expectedRules": [],
+    "text": "Hey, I saw your portfolio on IG. Could you edit 3 short videos for my bakery's page? HK$400 per video, paid on delivery by FPS." },
+  { "id": "b10-expo-mixed", "lang": "mixed", "expectedBand": "LOW", "expectedRules": [],
+    "text": "急聘！Exhibition helper at the convention centre, 2 days next week, HK$700/day, 公司提供午餐。Please WhatsApp 6xxx xxxx with your name to book an interview slot." }
+]

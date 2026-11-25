@@ -1,0 +1,9 @@
+{
+  "note": "Written by eval/run.ts from real API usage. Do not edit by hand.",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-25T14:44:38.106Z",
+  "checks": 36,
+  "usdPerCheck": 0.00724,
+  "hkdPerCheck": 0.0564,
+  "p50LatencyMs": 3022
+}

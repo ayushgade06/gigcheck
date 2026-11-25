@@ -1,0 +1,73 @@
+{
+  "recorded": "2026-11-25T14:44:11.567Z",
+  "promptVersion": "v2",
+  "latencyMs": 4635,
+  "sampleId": "task",
+  "text": "Remote part-time job for students! Help online shops boost sales by rating products on your phone, about 20 mins a day. Earn HK$300–1,200 daily commission.\n\nYour first 3 tasks are free. After that you prepay orders to unlock VIP tasks with higher commission (refunded with a 30% bonus).\n\nNo experience, no interview. Message our HR on WhatsApp to begin. Limited slots today!",
+  "extraction": {
+    "is_offer": true,
+    "employer": {
+      "kind": "company",
+      "name": null,
+      "has_registration_or_address": false,
+      "contact_channels": [
+        "WhatsApp"
+      ]
+    },
+    "pay": {
+      "amount": 300,
+      "currency": "HKD",
+      "unit": "day",
+      "hours_per_unit": null,
+      "units_per_week": null
+    },
+    "hours": {
+      "paid_hours_per_week": null,
+      "unpaid_hours_per_week": null,
+      "trips_per_week": 0,
+      "commute_minutes_round_trip": null
+    },
+    "costs": {
+      "upfront_fee_hkd": null,
+      "transport_hkd_per_trip": null,
+      "other_costs_hkd_per_week": null,
+      "platform_fee_percent": null
+    },
+    "skills_required": "none",
+    "signals": [
+      {
+        "rule_id": "TASK_COMMISSION",
+        "quote": "Help online shops boost sales by rating products on your phone"
+      },
+      {
+        "rule_id": "TASK_COMMISSION",
+        "quote": "After that you prepay orders to unlock VIP tasks with higher commission (refunded with a 30% bonus)."
+      },
+      {
+        "rule_id": "ADVANCE_FEE",
+        "quote": "After that you prepay orders to unlock VIP tasks with higher commission"
+      },
+      {
+        "rule_id": "TOO_GOOD_PAY",
+        "quote": "about 20 mins a day. Earn HK$300–1,200 daily commission."
+      },
+      {
+        "rule_id": "RUSHED_HIRING",
+        "quote": "No experience, no interview."
+      },
+      {
+        "rule_id": "OFF_PLATFORM",
+        "quote": "Message our HR on WhatsApp to begin."
+      },
+      {
+        "rule_id": "URGENCY",
+        "quote": "Limited slots today!"
+      }
+    ]
+  },
+  "model": "claude-opus-5-5",
+  "inputTokens": 149,
+  "outputTokens": 538,
+  "cacheReadTokens": 3272,
+  "cacheWriteTokens": 0
+}
