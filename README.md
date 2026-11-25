@@ -6,7 +6,7 @@ Paste any job, internship or side-gig message. In about 3 seconds GigCheck highl
 
 Built solo for **SMBP FinHack｜小錢大計 2026, Finance Track** (scam awareness + side-business cost management).
 
-- **Live demo:** _not deployed yet (see "Deploy" below)_
+- **Live demo:** https://gigcheck-delta.vercel.app
 - **Demo video:** _to be added_
 
 ![High-risk result](docs/screenshots/02-high-risk-desktop-en.png)

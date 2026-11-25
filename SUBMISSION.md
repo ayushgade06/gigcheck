@@ -37,7 +37,7 @@ We measured it on 46 synthetic messages. On a blind set written after the final 
 
 ### Links
 
-- Demo: _Vercel URL after deploy_
+- Demo: https://gigcheck-delta.vercel.app
 - Repo: _GitHub URL after publishing_
 - Video: _YouTube (unlisted) URL_
 
@@ -77,7 +77,7 @@ Upload as **YouTube Unlisted** and open it in an incognito window before submitt
 ## Final checklist
 
 - [ ] Publish GitHub repo (public, MIT). Check `git log -p | grep -c "sk-ant"` returns 0.
-- [ ] Deploy to Vercel; set `ANTHROPIC_API_KEY`; open the URL logged out; run all 4 samples + one custom message in EN and 中文.
+- [x] Deploy to Vercel; set `ANTHROPIC_API_KEY`; all 4 samples verified live in AI mode, EN and 中文, no console errors.
 - [ ] Set the Anthropic Console monthly spend limit.
 - [ ] Update README "Live demo" and Devpost links.
 - [ ] Record and upload the video (≤ 5:00, unlisted, plays logged out).

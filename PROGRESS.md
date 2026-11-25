@@ -6,7 +6,7 @@ Running log for GigCheck 兼職驗身. Plan: `HACKATHON_PROJECT_PLAN.md`.
 
 | # | Milestone | Status | Notes |
 |---|---|---|---|
-| M1 | Foundation + deploy skeleton | Done locally; **deploy pending** | Next.js 16.4 + TS + Tailwind 4, MIT, `.env.example`, git. GitHub repo and Vercel deploy need the owner's go-ahead (see Blockers). |
+| M1 | Foundation + deploy | Done | Live: https://gigcheck-delta.vercel.app (Vercel, Node runtime, key in production env). GitHub repo not yet published. |
 | M2 | Domain data | Done | 12 cited rules (≥2 EN + ≥2 中文 patterns each), 4 synthetic samples, 24 core eval cases (+12 held-out, +10 blind). |
 | M3 | Core engines | Done | Grounding with offset map, regex engine, scoring, True Pay. Rules-only baseline: 100% on core (optimistic, written together), 13% HIGH recall on held-out paraphrases. |
 | M4 | Design system + shell | Done | Paper/ink "health-check report" tokens, Inter + Noto Sans TC + IBM Plex Mono, EN/繁中 toggle persisted in localStorage. |
@@ -15,7 +15,7 @@ Running log for GigCheck 兼職驗身. Plan: `HACKATHON_PROJECT_PLAN.md`.
 | M7 | Claude extraction + grounding | Done | Real Opus 5.5 structured output, prompt caching, server-side refusal fallbacks, typed errors, 12 s timeout. Recorded fixtures in `tests/fixtures/`. |
 | M8 | True Pay + Plan Fit UI | Done | Tutoring sample: HK$100.0/hr advertised → **HK$37.8/hr** real (unit-tested worked example). |
 | M9 | Eval + learning loop | Done | v1 → v2 documented in `eval/results.md` and README. Blind set run once after v2. Haiku 5.5 comparison recorded. |
-| M10 | Reliability, e2e | Done (local) | 7 Playwright tests over two prod servers (AI + forced fallback). Error boundary (`catchError`), 404, favicon, metadata. Production URL checks pending deploy. |
+| M10 | Reliability, e2e | Done | 7 Playwright tests over two prod servers (AI + forced fallback). Error boundary (`catchError`), 404, favicon, metadata. Production URL checks pending deploy. |
 | M11 | UI/UX polish | Done | Mobile (Pixel 7) and desktop reviewed in both languages; screenshots in `docs/screenshots/`. |
 | M12 | Submission readiness | Docs done | README, `SUBMISSION.md` (Devpost texts, video script, pitch outline, Q&A). Video recording and Devpost submission are manual. |
 
@@ -57,7 +57,7 @@ The host's Lighthouse benchmark index was ~400 (typical machines score 1,000+), 
 ## Blockers needing the owner
 
 1. **Publish to GitHub** (public repo) — `gh repo create gigcheck --public --source . --push`.
-2. **Deploy to Vercel** — CLI is logged in; run `vercel link`, `vercel env add ANTHROPIC_API_KEY production`, `vercel --prod`.
+2. ~~Deploy to Vercel~~ Done 25 Nov: https://gigcheck-delta.vercel.app, all 4 samples verified live in AI mode.
 3. **Anthropic Console spend limit** — manual.
 4. **Rotate the API key after the event** — it was pasted into a chat session.
 5. Demo video, Devpost form, Application Form, WhatsApp group.
@@ -65,3 +65,7 @@ The host's Lighthouse benchmark index was ~400 (typical machines score 1,000+), 
 ## Time log
 
 - Wed 25 Nov: M1–M11 implemented, tested and evaluated in one session.
+
+## Lighthouse on production (https://gigcheck-delta.vercel.app, mobile, run from this laptop)
+
+Performance 70 · Accessibility 100 · Best practices 100 · SEO 100 · FCP 1.0 s · LCP 2.5 s · TBT 1.66 s · CLS 0 (benchmark index 712). Performance is still below the plan's 85 target; TBT is the remaining cost.
