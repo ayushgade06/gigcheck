@@ -174,7 +174,7 @@ e2e/                   Playwright smoke tests
 
 ## Built during the event vs pre-existing
 
-Everything in this repository was written during the event (19-28 Nov 2026). `HACKATHON_PROJECT_PLAN.md` is the pre-build research and design plan. Open-source libraries used:
+Everything in this repository was written during the event (19-28 Nov 2026). A pre-build research and design plan was written first and is kept private (it contains personal details). Open-source libraries used:
 
 | Library | Licence | Use |
 |---|---|---|

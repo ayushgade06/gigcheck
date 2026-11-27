@@ -1,0 +1,104 @@
+{
+ "spoken": "One tap on the language switch, and the whole interface changes to Hong Kong Traditional Chinese, without a reload.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 7.056,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.2125,
+   "w": "One"
+  },
+  {
+   "t": 0.3125,
+   "d": 0.275,
+   "w": "tap"
+  },
+  {
+   "t": 0.5875,
+   "d": 0.075,
+   "w": "on"
+  },
+  {
+   "t": 0.675,
+   "d": 0.0625,
+   "w": "the"
+  },
+  {
+   "t": 0.7375,
+   "d": 0.35,
+   "w": "language"
+  },
+  {
+   "t": 1.1,
+   "d": 0.425,
+   "w": "switch"
+  },
+  {
+   "t": 1.75,
+   "d": 0.2125,
+   "w": "and"
+  },
+  {
+   "t": 1.975,
+   "d": 0.05,
+   "w": "the"
+  },
+  {
+   "t": 2.0375,
+   "d": 0.325,
+   "w": "whole"
+  },
+  {
+   "t": 2.375,
+   "d": 0.55,
+   "w": "interface"
+  },
+  {
+   "t": 2.9375,
+   "d": 0.475,
+   "w": "changes"
+  },
+  {
+   "t": 3.4125,
+   "d": 0.075,
+   "w": "to"
+  },
+  {
+   "t": 3.5,
+   "d": 0.3375,
+   "w": "Hong"
+  },
+  {
+   "t": 3.85,
+   "d": 0.4,
+   "w": "Kong"
+  },
+  {
+   "t": 4.2625,
+   "d": 0.475,
+   "w": "Traditional"
+  },
+  {
+   "t": 4.75,
+   "d": 0.5625,
+   "w": "Chinese"
+  },
+  {
+   "t": 5.675,
+   "d": 0.3125,
+   "w": "without"
+  },
+  {
+   "t": 6.0,
+   "d": 0.025,
+   "w": "a"
+  },
+  {
+   "t": 6.0375,
+   "d": 0.65,
+   "w": "reload"
+  }
+ ],
+ "hash": "515eebfc6b"
+}

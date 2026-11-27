@@ -1,0 +1,94 @@
+{
+ "spoken": "Now the other message: a tutoring offer, written in Chinese, with the student's own note on travel.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 6.648,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.2375,
+   "w": "Now"
+  },
+  {
+   "t": 0.3375,
+   "d": 0.125,
+   "w": "the"
+  },
+  {
+   "t": 0.475,
+   "d": 0.225,
+   "w": "other"
+  },
+  {
+   "t": 0.7,
+   "d": 0.5125,
+   "w": "message"
+  },
+  {
+   "t": 1.775,
+   "d": 0.05,
+   "w": "a"
+  },
+  {
+   "t": 1.8375,
+   "d": 0.4125,
+   "w": "tutoring"
+  },
+  {
+   "t": 2.2625,
+   "d": 0.5,
+   "w": "offer"
+  },
+  {
+   "t": 3.025,
+   "d": 0.275,
+   "w": "written"
+  },
+  {
+   "t": 3.3125,
+   "d": 0.125,
+   "w": "in"
+  },
+  {
+   "t": 3.45,
+   "d": 0.6125,
+   "w": "Chinese"
+  },
+  {
+   "t": 4.4375,
+   "d": 0.1375,
+   "w": "with"
+  },
+  {
+   "t": 4.575,
+   "d": 0.0875,
+   "w": "the"
+  },
+  {
+   "t": 4.675,
+   "d": 0.4375,
+   "w": "student's"
+  },
+  {
+   "t": 5.125,
+   "d": 0.2625,
+   "w": "own"
+  },
+  {
+   "t": 5.4,
+   "d": 0.1875,
+   "w": "note"
+  },
+  {
+   "t": 5.6,
+   "d": 0.1375,
+   "w": "on"
+  },
+  {
+   "t": 5.75,
+   "d": 0.5375,
+   "w": "travel"
+  }
+ ],
+ "hash": "def4bfa866"
+}

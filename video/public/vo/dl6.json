@@ -1,0 +1,84 @@
+{
+ "spoken": "Plan fit turns pay into time: seventeen weeks of lessons to save five thousand dollars.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 6.096,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.3375,
+   "w": "Plan"
+  },
+  {
+   "t": 0.4375,
+   "d": 0.3125,
+   "w": "fit"
+  },
+  {
+   "t": 0.7625,
+   "d": 0.35,
+   "w": "turns"
+  },
+  {
+   "t": 1.125,
+   "d": 0.2875,
+   "w": "pay"
+  },
+  {
+   "t": 1.4125,
+   "d": 0.1625,
+   "w": "into"
+  },
+  {
+   "t": 1.5875,
+   "d": 0.4375,
+   "w": "time"
+  },
+  {
+   "t": 2.55,
+   "d": 0.4875,
+   "w": "seventeen"
+  },
+  {
+   "t": 3.0375,
+   "d": 0.2375,
+   "w": "weeks"
+  },
+  {
+   "t": 3.2875,
+   "d": 0.075,
+   "w": "of"
+  },
+  {
+   "t": 3.375,
+   "d": 0.525,
+   "w": "lessons"
+  },
+  {
+   "t": 3.9,
+   "d": 0.1125,
+   "w": "to"
+  },
+  {
+   "t": 4.025,
+   "d": 0.4,
+   "w": "save"
+  },
+  {
+   "t": 4.4375,
+   "d": 0.3625,
+   "w": "five"
+  },
+  {
+   "t": 4.8125,
+   "d": 0.375,
+   "w": "thousand"
+  },
+  {
+   "t": 5.1875,
+   "d": 0.5375,
+   "w": "dollars"
+  }
+ ],
+ "hash": "e64008cf6d"
+}

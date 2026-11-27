@@ -1,0 +1,134 @@
+{
+ "spoken": "Advertised: a hundred dollars an hour. Real: thirty-seven dollars eighty. That's sixty-two percent less than it looks, and below the forty-three dollars ten minimum-wage benchmark.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 11.832,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.7625,
+   "w": "Advertised"
+  },
+  {
+   "t": 1.2375,
+   "d": 0.025,
+   "w": "a"
+  },
+  {
+   "t": 1.275,
+   "d": 0.4,
+   "w": "hundred"
+  },
+  {
+   "t": 1.6875,
+   "d": 0.325,
+   "w": "dollars"
+  },
+  {
+   "t": 2.0125,
+   "d": 0.075,
+   "w": "an"
+  },
+  {
+   "t": 2.0875,
+   "d": 0.4,
+   "w": "hour"
+  },
+  {
+   "t": 2.875,
+   "d": 0.5125,
+   "w": "Real"
+  },
+  {
+   "t": 3.95,
+   "d": 0.5875,
+   "w": "thirty-seven"
+  },
+  {
+   "t": 4.5375,
+   "d": 0.4625,
+   "w": "dollars"
+  },
+  {
+   "t": 5.0125,
+   "d": 0.3625,
+   "w": "eighty"
+  },
+  {
+   "t": 5.775,
+   "d": 0.2875,
+   "w": "That's"
+  },
+  {
+   "t": 6.0625,
+   "d": 0.5375,
+   "w": "sixty-two"
+  },
+  {
+   "t": 6.6125,
+   "d": 0.425,
+   "w": "percent"
+  },
+  {
+   "t": 7.05,
+   "d": 0.2375,
+   "w": "less"
+  },
+  {
+   "t": 7.3,
+   "d": 0.1375,
+   "w": "than"
+  },
+  {
+   "t": 7.4375,
+   "d": 0.1,
+   "w": "it"
+  },
+  {
+   "t": 7.5375,
+   "d": 0.325,
+   "w": "looks"
+  },
+  {
+   "t": 8.0375,
+   "d": 0.2375,
+   "w": "and"
+  },
+  {
+   "t": 8.2875,
+   "d": 0.3875,
+   "w": "below"
+  },
+  {
+   "t": 8.6875,
+   "d": 0.125,
+   "w": "the"
+  },
+  {
+   "t": 8.825,
+   "d": 0.5125,
+   "w": "forty-three"
+  },
+  {
+   "t": 9.35,
+   "d": 0.4875,
+   "w": "dollars"
+  },
+  {
+   "t": 9.85,
+   "d": 0.375,
+   "w": "ten"
+  },
+  {
+   "t": 10.225,
+   "d": 0.6375,
+   "w": "minimum-wage"
+  },
+  {
+   "t": 10.875,
+   "d": 0.6125,
+   "w": "benchmark"
+  }
+ ],
+ "hash": "d0aa3b8ad8"
+}

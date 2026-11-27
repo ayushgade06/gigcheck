@@ -1,0 +1,84 @@
+{
+ "spoken": "Every card cites its source. This one comes from the Labour Department's guide for students.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 5.544,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.3,
+   "w": "Every"
+  },
+  {
+   "t": 0.3875,
+   "d": 0.4,
+   "w": "card"
+  },
+  {
+   "t": 0.8,
+   "d": 0.325,
+   "w": "cites"
+  },
+  {
+   "t": 1.1375,
+   "d": 0.1375,
+   "w": "its"
+  },
+  {
+   "t": 1.275,
+   "d": 0.5125,
+   "w": "source"
+  },
+  {
+   "t": 2.1875,
+   "d": 0.275,
+   "w": "This"
+  },
+  {
+   "t": 2.4625,
+   "d": 0.2625,
+   "w": "one"
+  },
+  {
+   "t": 2.7375,
+   "d": 0.3875,
+   "w": "comes"
+  },
+  {
+   "t": 3.1375,
+   "d": 0.1375,
+   "w": "from"
+  },
+  {
+   "t": 3.2875,
+   "d": 0.0875,
+   "w": "the"
+  },
+  {
+   "t": 3.375,
+   "d": 0.3125,
+   "w": "Labour"
+  },
+  {
+   "t": 3.7,
+   "d": 0.4875,
+   "w": "Department's"
+  },
+  {
+   "t": 4.2,
+   "d": 0.275,
+   "w": "guide"
+  },
+  {
+   "t": 4.4875,
+   "d": 0.1125,
+   "w": "for"
+  },
+  {
+   "t": 4.6125,
+   "d": 0.5625,
+   "w": "students"
+  }
+ ],
+ "hash": "2fbee34ea4"
+}

@@ -1,0 +1,59 @@
+{
+ "spoken": "No major red flags found. Notice it never says safe.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 4.224,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.3125,
+   "w": "No"
+  },
+  {
+   "t": 0.4,
+   "d": 0.3875,
+   "w": "major"
+  },
+  {
+   "t": 0.8,
+   "d": 0.2,
+   "w": "red"
+  },
+  {
+   "t": 1.0125,
+   "d": 0.4125,
+   "w": "flags"
+  },
+  {
+   "t": 1.4375,
+   "d": 0.4625,
+   "w": "found"
+  },
+  {
+   "t": 2.275,
+   "d": 0.375,
+   "w": "Notice"
+  },
+  {
+   "t": 2.6625,
+   "d": 0.1,
+   "w": "it"
+  },
+  {
+   "t": 2.775,
+   "d": 0.3375,
+   "w": "never"
+  },
+  {
+   "t": 3.125,
+   "d": 0.2625,
+   "w": "says"
+  },
+  {
+   "t": 3.3875,
+   "d": 0.475,
+   "w": "safe"
+  }
+ ],
+ "hash": "b1acf257aa"
+}

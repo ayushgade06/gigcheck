@@ -1,0 +1,59 @@
+{
+ "spoken": "Forty-seven unit and integration tests and seven browser tests pass.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 4.992,
+ "words": [
+  {
+   "t": 0.1875,
+   "d": 0.55,
+   "w": "Forty-seven"
+  },
+  {
+   "t": 0.75,
+   "d": 0.35,
+   "w": "unit"
+  },
+  {
+   "t": 1.2,
+   "d": 0.1375,
+   "w": "and"
+  },
+  {
+   "t": 1.3875,
+   "d": 0.5625,
+   "w": "integration"
+  },
+  {
+   "t": 1.9625,
+   "d": 0.4375,
+   "w": "tests"
+  },
+  {
+   "t": 2.6625,
+   "d": 0.2875,
+   "w": "and"
+  },
+  {
+   "t": 2.9625,
+   "d": 0.4125,
+   "w": "seven"
+  },
+  {
+   "t": 3.3875,
+   "d": 0.3625,
+   "w": "browser"
+  },
+  {
+   "t": 3.7625,
+   "d": 0.35,
+   "w": "tests"
+  },
+  {
+   "t": 4.1125,
+   "d": 0.5125,
+   "w": "pass"
+  }
+ ],
+ "hash": "2d160b4889"
+}

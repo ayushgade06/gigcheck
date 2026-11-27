@@ -1,0 +1,89 @@
+{
+ "spoken": "Every quote is checked against the original text. If it isn't really there, it's thrown away.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 5.52,
+ "words": [
+  {
+   "t": 0.1,
+   "d": 0.2625,
+   "w": "Every"
+  },
+  {
+   "t": 0.375,
+   "d": 0.45,
+   "w": "quote"
+  },
+  {
+   "t": 0.8875,
+   "d": 0.15,
+   "w": "is"
+  },
+  {
+   "t": 1.05,
+   "d": 0.3625,
+   "w": "checked"
+  },
+  {
+   "t": 1.425,
+   "d": 0.275,
+   "w": "against"
+  },
+  {
+   "t": 1.7,
+   "d": 0.0625,
+   "w": "the"
+  },
+  {
+   "t": 1.775,
+   "d": 0.475,
+   "w": "original"
+  },
+  {
+   "t": 2.2625,
+   "d": 0.525,
+   "w": "text"
+  },
+  {
+   "t": 3.15,
+   "d": 0.1125,
+   "w": "If"
+  },
+  {
+   "t": 3.275,
+   "d": 0.0625,
+   "w": "it"
+  },
+  {
+   "t": 3.35,
+   "d": 0.225,
+   "w": "isn't"
+  },
+  {
+   "t": 3.5875,
+   "d": 0.2875,
+   "w": "really"
+  },
+  {
+   "t": 3.8875,
+   "d": 0.325,
+   "w": "there"
+  },
+  {
+   "t": 4.225,
+   "d": 0.1875,
+   "w": "it's"
+  },
+  {
+   "t": 4.425,
+   "d": 0.3,
+   "w": "thrown"
+  },
+  {
+   "t": 4.7375,
+   "d": 0.4375,
+   "w": "away"
+  }
+ ],
+ "hash": "bd21d00206"
+}

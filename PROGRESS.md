@@ -1,6 +1,6 @@
 # PROGRESS
 
-Running log for GigCheck 兼職驗身. Plan: `HACKATHON_PROJECT_PLAN.md`.
+Running log for GigCheck 兼職驗身. The pre-build plan is kept out of the public repo (personal details).
 
 ## Milestones
 
@@ -52,11 +52,11 @@ The host's Lighthouse benchmark index was ~400 (typical machines score 1,000+), 
 
 - Blind-set false alarm: legit "急聘" exhibition-helper post → CAUTION. Left unfixed on purpose (blind set).
 - Rate limiting is best-effort per serverless instance.
-- `HACKATHON_PROJECT_PLAN.md` includes personal details (university, age) and judge research. Decide whether to keep it in a public repo.
+- The pre-build plan (personal details, judge research) is gitignored and was removed from history before publishing.
 
 ## Blockers needing the owner
 
-1. **Publish to GitHub** (public repo) — `gh repo create gigcheck --public --source . --push`.
+1. ~~Publish to GitHub~~ Done 27 Nov: https://github.com/ayushgade06/gigcheck
 2. ~~Deploy to Vercel~~ Done 25 Nov: https://gigcheck-delta.vercel.app, all 4 samples verified live in AI mode.
 3. **Anthropic Console spend limit** — manual.
 4. **Rotate the API key after the event** — it was pasted into a chat session.

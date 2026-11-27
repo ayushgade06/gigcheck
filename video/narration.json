@@ -1,0 +1,354 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+0%",
+  "fps": 30,
+  "transition": 18,
+  "note": "{display|spoken}: captions show `display`, Ava says `spoken` (numbers as digits on screen). Ava speaks English only. lead/gap/tail are frames. `zh`: on-screen Chinese UI text captioned in Chinese (second caption line + SRT), cued [line, word, seconds]. Every fact is sourced in VOICEOVER_SCRIPT.md.",
+  "clicks": [
+    [
+      "sc1",
+      "one"
+    ],
+    [
+      "sc5",
+      "tap"
+    ],
+    [
+      "dl1",
+      "chinese"
+    ],
+    [
+      "dl5",
+      "zero"
+    ],
+    [
+      "zh2",
+      "tap"
+    ]
+  ],
+  "ticks": [
+    [
+      "pb5",
+      "seventeen"
+    ],
+    [
+      "pb5",
+      "hundred",
+      1
+    ],
+    [
+      "pb6",
+      "eighty-two"
+    ],
+    [
+      "dl4",
+      "thirty-seven"
+    ],
+    [
+      "pr2",
+      "zero"
+    ],
+    [
+      "pr2",
+      "six",
+      1
+    ],
+    [
+      "fs1",
+      "five"
+    ]
+  ],
+  "stamps": [
+    [
+      "sc1",
+      "one",
+      0,
+      191
+    ],
+    [
+      "dl1",
+      "chinese",
+      0,
+      109
+    ]
+  ],
+  "zh": [
+    [
+      "dl1",
+      "tutoring",
+      7.5,
+      "【補習個案】中三數學，每星期兩堂，每堂1.5小時，每堂$150。"
+    ],
+    [
+      "zh2",
+      "whole",
+      6.0,
+      "答應之前，驗一驗：係咪真？值唔值？"
+    ],
+    [
+      "zh3",
+      "verdict",
+      5.0,
+      "未發現主要警號 · 真實時薪 HK$37.8/小時"
+    ],
+    [
+      "cl1",
+      "gigcheck",
+      6.0,
+      "GigCheck 兼職驗身 · 答應之前，驗一驗。"
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "problem",
+      "lead": 30,
+      "tail": 22,
+      "lines": [
+        {
+          "id": "pb1",
+          "gap": 10,
+          "text": "Two messages arrive on the same day."
+        },
+        {
+          "id": "pb2",
+          "gap": 6,
+          "text": "One offers easy money: {HK$800|eight hundred dollars} a day, no interview."
+        },
+        {
+          "id": "pb3",
+          "gap": 16,
+          "text": "The other is a maths tutoring job, at {HK$150|a hundred and fifty dollars} a lesson."
+        },
+        {
+          "id": "pb4",
+          "gap": 36,
+          "text": "One is a crime. The other is a bad deal. Which is which?"
+        },
+        {
+          "id": "pb5",
+          "gap": 10,
+          "text": "It matters. By September 2025, Hong Kong police had recorded {1,711|seventeen hundred and eleven} scam cases involving university students, with {HK$180 million|a hundred and eighty million dollars} lost."
+        },
+        {
+          "id": "pb6",
+          "gap": 10,
+          "text": "In a {PolyU|Poly U}-led survey of {3,189|three thousand one hundred and eighty-nine} students, {82%|eighty-two percent} had encountered scams."
+        },
+        {
+          "id": "pb7",
+          "text": "And more and more, the scam arrives looking like a job."
+        }
+      ]
+    },
+    {
+      "id": "scam",
+      "reveal": true,
+      "lead": 24,
+      "tail": 20,
+      "lines": [
+        {
+          "id": "sc1",
+          "gap": 20,
+          "text": "This is GigCheck. Paste any job or side-gig message, or try a sample. Let's tap the easy-money one."
+        },
+        {
+          "id": "sc2",
+          "gap": 4,
+          "text": "It reads the message, checks twelve Hong Kong red-flag rules, and works out the real pay."
+        },
+        {
+          "id": "sc3",
+          "gap": 14,
+          "text": "High risk. Eight red flags, two of them critical."
+        },
+        {
+          "id": "sc4",
+          "gap": 14,
+          "text": "Each flag is underlined inside your own message, so you can see exactly which words set it off."
+        },
+        {
+          "id": "sc5",
+          "gap": 10,
+          "text": "Here's the worst one: just lend us your bank account. Tap it, and the card explains why."
+        },
+        {
+          "id": "sc6",
+          "gap": 12,
+          "text": "Letting others move money through your account makes you a money mule. Money laundering carries up to {14|fourteen} years in jail, and a {HK$5M|five million dollar} fine."
+        },
+        {
+          "id": "sc7",
+          "gap": 14,
+          "text": "Every card cites its source. This one comes from the Labour Department's guide for students."
+        },
+        {
+          "id": "sc8",
+          "text": "Then, what to do next: check the number on {Scameter+|Scameter Plus}, or call the Anti-Scam Helpline, {18222|one eight two two two}."
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "lead": 20,
+      "tail": 20,
+      "lines": [
+        {
+          "id": "dl1",
+          "gap": 20,
+          "text": "Now the other message: a tutoring offer, written in Chinese, with the student's own note on travel."
+        },
+        {
+          "id": "dl2",
+          "gap": 14,
+          "text": "No major red flags found. Notice it never says safe."
+        },
+        {
+          "id": "dl3",
+          "gap": 12,
+          "text": "But is it worth it? True Pay counts what the ad leaves out: an hour of unpaid prep per lesson, a fifty-minute round trip, and {HK$24|twenty-four dollars} in fares."
+        },
+        {
+          "id": "dl4",
+          "gap": 18,
+          "text": "Advertised: {HK$100.0|a hundred dollars} an hour. Real: {HK$37.8|thirty-seven dollars eighty}. That's {62%|sixty-two percent} less than it looks, and below the {HK$43.1|forty-three dollars ten} minimum-wage benchmark."
+        },
+        {
+          "id": "dl5",
+          "gap": 14,
+          "text": "Every number is editable. Set the fare to zero, and it recalculates instantly: {HK$45.0|forty-five dollars} an hour. Even with free travel, it's only just above the line."
+        },
+        {
+          "id": "dl6",
+          "text": "Plan fit turns pay into time: {17|seventeen} weeks of lessons to save {HK$5,000|five thousand dollars}."
+        }
+      ]
+    },
+    {
+      "id": "zh",
+      "lead": 20,
+      "tail": 20,
+      "lines": [
+        {
+          "id": "zh1",
+          "gap": 10,
+          "text": "GigCheck is bilingual. Messages can be English, Chinese, or a mix."
+        },
+        {
+          "id": "zh2",
+          "gap": 14,
+          "text": "One tap on the language switch, and the whole interface changes to Hong Kong Traditional Chinese, without a reload."
+        },
+        {
+          "id": "zh3",
+          "text": "The verdict, True Pay and next steps all follow, so students can check in the language they think in."
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "lead": 20,
+      "tail": 18,
+      "lines": [
+        {
+          "id": "hw1",
+          "gap": 14,
+          "text": "So how does it decide? The AI reads, and the rules decide."
+        },
+        {
+          "id": "hw2",
+          "gap": 10,
+          "text": "Claude only extracts facts, like pay, hours and costs, plus exact quotes from the message."
+        },
+        {
+          "id": "hw3",
+          "gap": 10,
+          "text": "Every quote is checked against the original text. If it isn't really there, it's thrown away."
+        },
+        {
+          "id": "hw4",
+          "gap": 10,
+          "text": "Then a fixed rulebook of twelve Hong Kong red flags, each with an official source, sets the score. The AI never does."
+        },
+        {
+          "id": "hw5",
+          "text": "And if the AI is down, the rules still answer."
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "lead": 20,
+      "tail": 20,
+      "lines": [
+        {
+          "id": "pr1",
+          "gap": 12,
+          "text": "But do we need the AI at all? We tested on a blind set, written after the final version and never tuned on."
+        },
+        {
+          "id": "pr2",
+          "gap": 14,
+          "text": "Rules alone caught zero of six scams. AI plus rules caught six of six, with one false alarm in four legitimate messages."
+        },
+        {
+          "id": "pr3",
+          "text": "The verdict: the AI catches new wording, and the rules keep every answer explainable."
+        }
+      ]
+    },
+    {
+      "id": "feasible",
+      "lead": 20,
+      "tail": 20,
+      "lines": [
+        {
+          "id": "fs1",
+          "gap": 10,
+          "text": "It's cheap to run: about {HK$0.056|five point six Hong Kong cents} per check, measured, and {HK$0|zero} for hosting."
+        },
+        {
+          "id": "fs2",
+          "gap": 10,
+          "text": "A typical answer takes about three seconds. There are no accounts, nothing is stored, and message text never reaches the logs."
+        },
+        {
+          "id": "fs3",
+          "gap": 10,
+          "text": "{47|Forty-seven} unit and integration tests and seven browser tests pass."
+        },
+        {
+          "id": "fs4",
+          "text": "The plan: free for students, shared through university careers and student-affairs offices."
+        }
+      ]
+    },
+    {
+      "id": "learned",
+      "lead": 20,
+      "tail": 16,
+      "lines": [
+        {
+          "id": "ln1",
+          "gap": 10,
+          "text": "What we learned: version one's biggest problem was false alarms, not misses. Version two fixed them."
+        },
+        {
+          "id": "ln2",
+          "text": "And we kept a blind test set we never tuned on, so our numbers stay honest."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lead": 22,
+      "tail": 150,
+      "lines": [
+        {
+          "id": "cl1",
+          "rate": "-6%",
+          "text": "GigCheck. Before you say yes: is it real, and is it worth it?"
+        }
+      ]
+    }
+  ]
+}

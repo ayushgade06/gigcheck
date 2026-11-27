@@ -1,0 +1,3709 @@
+{
+ "fps": 30,
+ "transition": 18,
+ "total": 8345,
+ "scenes": [
+  {
+   "id": "problem",
+   "from": 0,
+   "dur": 1332
+  },
+  {
+   "id": "scam",
+   "from": 1314,
+   "dur": 1671
+  },
+  {
+   "id": "deal",
+   "from": 2967,
+   "dur": 1632
+  },
+  {
+   "id": "zh",
+   "from": 4581,
+   "dur": 627
+  },
+  {
+   "id": "how",
+   "from": 5190,
+   "dur": 947
+  },
+  {
+   "id": "proof",
+   "from": 6119,
+   "dur": 712
+  },
+  {
+   "id": "feasible",
+   "from": 6813,
+   "dur": 842
+  },
+  {
+   "id": "learned",
+   "from": 7637,
+   "dur": 392
+  },
+  {
+   "id": "close",
+   "from": 8011,
+   "dur": 334
+  }
+ ],
+ "lines": [
+  {
+   "id": "pb1",
+   "scene": "problem",
+   "from": 30,
+   "local": 30,
+   "dur": 83,
+   "src": "vo/pb1.mp3",
+   "text": "Two messages arrive on the same day.",
+   "phrases": [
+    {
+     "text": "Two messages arrive on the same day.",
+     "start": 0.087,
+     "end": 2.4
+    }
+   ],
+   "words": [
+    {
+     "w": "Two",
+     "f": 3
+    },
+    {
+     "w": "messages",
+     "f": 9
+    },
+    {
+     "w": "arrive",
+     "f": 26
+    },
+    {
+     "w": "on",
+     "f": 43
+    },
+    {
+     "w": "the",
+     "f": 46
+    },
+    {
+     "w": "same",
+     "f": 49
+    },
+    {
+     "w": "day",
+     "f": 61
+    }
+   ]
+  },
+  {
+   "id": "pb2",
+   "scene": "problem",
+   "from": 123,
+   "local": 123,
+   "dur": 135,
+   "src": "vo/pb2.mp3",
+   "text": "One offers easy money: HK$800 a day, no interview.",
+   "phrases": [
+    {
+     "text": "One offers easy money: HK$800 a day, no interview.",
+     "start": 0.075,
+     "end": 4.138
+    }
+   ],
+   "words": [
+    {
+     "w": "One",
+     "f": 2
+    },
+    {
+     "w": "offers",
+     "f": 11
+    },
+    {
+     "w": "easy",
+     "f": 28
+    },
+    {
+     "w": "money",
+     "f": 36
+    },
+    {
+     "w": "eight",
+     "f": 66
+    },
+    {
+     "w": "hundred",
+     "f": 71
+    },
+    {
+     "w": "dollars",
+     "f": 81
+    },
+    {
+     "w": "a",
+     "f": 91
+    },
+    {
+     "w": "day",
+     "f": 93
+    },
+    {
+     "w": "no",
+     "f": 103
+    },
+    {
+     "w": "interview",
+     "f": 109
+    }
+   ]
+  },
+  {
+   "id": "pb3",
+   "scene": "problem",
+   "from": 264,
+   "local": 264,
+   "dur": 131,
+   "src": "vo/pb3.mp3",
+   "text": "The other is a maths tutoring job, at HK$150 a lesson.",
+   "phrases": [
+    {
+     "text": "The other is a maths tutoring job,",
+     "start": 0.075,
+     "end": 2.274
+    },
+    {
+     "text": "at HK$150 a lesson.",
+     "start": 2.275,
+     "end": 3.975
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "f": 2
+    },
+    {
+     "w": "other",
+     "f": 6
+    },
+    {
+     "w": "is",
+     "f": 17
+    },
+    {
+     "w": "a",
+     "f": 22
+    },
+    {
+     "w": "maths",
+     "f": 24
+    },
+    {
+     "w": "tutoring",
+     "f": 42
+    },
+    {
+     "w": "job",
+     "f": 53
+    },
+    {
+     "w": "at",
+     "f": 68
+    },
+    {
+     "w": "a",
+     "f": 72
+    },
+    {
+     "w": "hundred",
+     "f": 73
+    },
+    {
+     "w": "and",
+     "f": 83
+    },
+    {
+     "w": "fifty",
+     "f": 85
+    },
+    {
+     "w": "dollars",
+     "f": 93
+    },
+    {
+     "w": "a",
+     "f": 103
+    },
+    {
+     "w": "lesson",
+     "f": 105
+    }
+   ]
+  },
+  {
+   "id": "pb4",
+   "scene": "problem",
+   "from": 411,
+   "local": 411,
+   "dur": 133,
+   "src": "vo/pb4.mp3",
+   "text": "One is a crime. The other is a bad deal. Which is which?",
+   "phrases": [
+    {
+     "text": "One is a crime.",
+     "start": 0.05,
+     "end": 1.3860000000000001
+    },
+    {
+     "text": "The other is a bad deal.",
+     "start": 1.387,
+     "end": 3.1990000000000003
+    },
+    {
+     "text": "Which is which?",
+     "start": 3.2,
+     "end": 4.062
+    }
+   ],
+   "words": [
+    {
+     "w": "One",
+     "f": 2
+    },
+    {
+     "w": "is",
+     "f": 10
+    },
+    {
+     "w": "a",
+     "f": 13
+    },
+    {
+     "w": "crime",
+     "f": 15
+    },
+    {
+     "w": "The",
+     "f": 42
+    },
+    {
+     "w": "other",
+     "f": 47
+    },
+    {
+     "w": "is",
+     "f": 56
+    },
+    {
+     "w": "a",
+     "f": 61
+    },
+    {
+     "w": "bad",
+     "f": 64
+    },
+    {
+     "w": "deal",
+     "f": 73
+    },
+    {
+     "w": "Which",
+     "f": 96
+    },
+    {
+     "w": "is",
+     "f": 102
+    },
+    {
+     "w": "which",
+     "f": 106
+    }
+   ]
+  },
+  {
+   "id": "pb5",
+   "scene": "problem",
+   "from": 580,
+   "local": 580,
+   "dur": 375,
+   "src": "vo/pb5.mp3",
+   "text": "It matters. By September 2025, Hong Kong police had recorded 1,711 scam cases involving university students, with HK$180 million lost.",
+   "phrases": [
+    {
+     "text": "It matters.",
+     "start": 0.075,
+     "end": 1.362
+    },
+    {
+     "text": "By September 2025,",
+     "start": 1.363,
+     "end": 3.474
+    },
+    {
+     "text": "Hong Kong police had recorded 1,711",
+     "start": 3.475,
+     "end": 6.649
+    },
+    {
+     "text": "scam cases involving university students,",
+     "start": 6.65,
+     "end": 9.487
+    },
+    {
+     "text": "with HK$180 million lost.",
+     "start": 9.488,
+     "end": 12.113
+    }
+   ],
+   "words": [
+    {
+     "w": "It",
+     "f": 2
+    },
+    {
+     "w": "matters",
+     "f": 6
+    },
+    {
+     "w": "By",
+     "f": 41
+    },
+    {
+     "w": "September 2025",
+     "f": 46
+    },
+    {
+     "w": "Hong",
+     "f": 104
+    },
+    {
+     "w": "Kong",
+     "f": 110
+    },
+    {
+     "w": "police",
+     "f": 119
+    },
+    {
+     "w": "had",
+     "f": 131
+    },
+    {
+     "w": "recorded",
+     "f": 136
+    },
+    {
+     "w": "seventeen",
+     "f": 152
+    },
+    {
+     "w": "hundred",
+     "f": 168
+    },
+    {
+     "w": "and",
+     "f": 182
+    },
+    {
+     "w": "eleven",
+     "f": 187
+    },
+    {
+     "w": "scam",
+     "f": 200
+    },
+    {
+     "w": "cases",
+     "f": 210
+    },
+    {
+     "w": "involving",
+     "f": 227
+    },
+    {
+     "w": "university",
+     "f": 243
+    },
+    {
+     "w": "students",
+     "f": 260
+    },
+    {
+     "w": "with",
+     "f": 285
+    },
+    {
+     "w": "a",
+     "f": 289
+    },
+    {
+     "w": "hundred",
+     "f": 290
+    },
+    {
+     "w": "and",
+     "f": 306
+    },
+    {
+     "w": "eighty",
+     "f": 317
+    },
+    {
+     "w": "million",
+     "f": 325
+    },
+    {
+     "w": "dollars",
+     "f": 337
+    },
+    {
+     "w": "lost",
+     "f": 348
+    }
+   ]
+  },
+  {
+   "id": "pb6",
+   "scene": "problem",
+   "from": 965,
+   "local": 965,
+   "dur": 224,
+   "src": "vo/pb6.mp3",
+   "text": "In a PolyU-led survey of 3,189 students, 82% had encountered scams.",
+   "phrases": [
+    {
+     "text": "In a PolyU-led survey of 3,189 students,",
+     "start": 0.087,
+     "end": 4.936999999999999
+    },
+    {
+     "text": "82% had encountered scams.",
+     "start": 4.938,
+     "end": 7.062
+    }
+   ],
+   "words": [
+    {
+     "w": "In",
+     "f": 3
+    },
+    {
+     "w": "a",
+     "f": 6
+    },
+    {
+     "w": "Poly",
+     "f": 8
+    },
+    {
+     "w": "U-led",
+     "f": 19
+    },
+    {
+     "w": "survey",
+     "f": 30
+    },
+    {
+     "w": "of",
+     "f": 45
+    },
+    {
+     "w": "three",
+     "f": 52
+    },
+    {
+     "w": "thousand",
+     "f": 63
+    },
+    {
+     "w": "one",
+     "f": 77
+    },
+    {
+     "w": "hundred",
+     "f": 82
+    },
+    {
+     "w": "and",
+     "f": 94
+    },
+    {
+     "w": "eighty-nine",
+     "f": 104
+    },
+    {
+     "w": "students",
+     "f": 118
+    },
+    {
+     "w": "eighty-two",
+     "f": 148
+    },
+    {
+     "w": "percent",
+     "f": 160
+    },
+    {
+     "w": "had",
+     "f": 173
+    },
+    {
+     "w": "encountered",
+     "f": 178
+    },
+    {
+     "w": "scams",
+     "f": 193
+    }
+   ]
+  },
+  {
+   "id": "pb7",
+   "scene": "problem",
+   "from": 1199,
+   "local": 1199,
+   "dur": 111,
+   "src": "vo/pb7.mp3",
+   "text": "And more and more, the scam arrives looking like a job.",
+   "phrases": [
+    {
+     "text": "And more and more,",
+     "start": 0.075,
+     "end": 1.374
+    },
+    {
+     "text": "the scam arrives looking like a job.",
+     "start": 1.375,
+     "end": 3.325
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "f": 2
+    },
+    {
+     "w": "more",
+     "f": 6
+    },
+    {
+     "w": "and",
+     "f": 17
+    },
+    {
+     "w": "more",
+     "f": 21
+    },
+    {
+     "w": "the",
+     "f": 41
+    },
+    {
+     "w": "scam",
+     "f": 44
+    },
+    {
+     "w": "arrives",
+     "f": 57
+    },
+    {
+     "w": "looking",
+     "f": 72
+    },
+    {
+     "w": "like",
+     "f": 80
+    },
+    {
+     "w": "a",
+     "f": 85
+    },
+    {
+     "w": "job",
+     "f": 87
+    }
+   ]
+  },
+  {
+   "id": "sc1",
+   "scene": "scam",
+   "from": 1338,
+   "local": 24,
+   "dur": 227,
+   "src": "vo/sc1.mp3",
+   "text": "This is GigCheck. Paste any job or side-gig message, or try a sample. Let's tap the easy-money one.",
+   "phrases": [
+    {
+     "text": "This is GigCheck.",
+     "start": 0.075,
+     "end": 1.499
+    },
+    {
+     "text": "Paste any job or side-gig message, or try a sample.",
+     "start": 1.5,
+     "end": 5.686999999999999
+    },
+    {
+     "text": "Let's tap the easy-money one.",
+     "start": 5.688,
+     "end": 7.188
+    }
+   ],
+   "words": [
+    {
+     "w": "This",
+     "f": 2
+    },
+    {
+     "w": "is",
+     "f": 11
+    },
+    {
+     "w": "GigCheck",
+     "f": 16
+    },
+    {
+     "w": "Paste",
+     "f": 45
+    },
+    {
+     "w": "any",
+     "f": 55
+    },
+    {
+     "w": "job",
+     "f": 60
+    },
+    {
+     "w": "or",
+     "f": 74
+    },
+    {
+     "w": "side-gig",
+     "f": 80
+    },
+    {
+     "w": "message",
+     "f": 94
+    },
+    {
+     "w": "or",
+     "f": 122
+    },
+    {
+     "w": "try",
+     "f": 135
+    },
+    {
+     "w": "a",
+     "f": 141
+    },
+    {
+     "w": "sample",
+     "f": 143
+    },
+    {
+     "w": "Let's",
+     "f": 171
+    },
+    {
+     "w": "tap",
+     "f": 178
+    },
+    {
+     "w": "the",
+     "f": 189
+    },
+    {
+     "w": "easy-money",
+     "f": 191
+    },
+    {
+     "w": "one",
+     "f": 207
+    }
+   ]
+  },
+  {
+   "id": "sc2",
+   "scene": "scam",
+   "from": 1585,
+   "local": 271,
+   "dur": 169,
+   "src": "vo/sc2.mp3",
+   "text": "It reads the message, checks twelve Hong Kong red-flag rules, and works out the real pay.",
+   "phrases": [
+    {
+     "text": "It reads the message,",
+     "start": 0.075,
+     "end": 1.449
+    },
+    {
+     "text": "checks twelve Hong Kong red-flag rules,",
+     "start": 1.45,
+     "end": 3.874
+    },
+    {
+     "text": "and works out the real pay.",
+     "start": 3.875,
+     "end": 5.263
+    }
+   ],
+   "words": [
+    {
+     "w": "It",
+     "f": 2
+    },
+    {
+     "w": "reads",
+     "f": 6
+    },
+    {
+     "w": "the",
+     "f": 13
+    },
+    {
+     "w": "message",
+     "f": 16
+    },
+    {
+     "w": "checks",
+     "f": 44
+    },
+    {
+     "w": "twelve",
+     "f": 54
+    },
+    {
+     "w": "Hong",
+     "f": 64
+    },
+    {
+     "w": "Kong",
+     "f": 72
+    },
+    {
+     "w": "red-flag",
+     "f": 84
+    },
+    {
+     "w": "rules",
+     "f": 98
+    },
+    {
+     "w": "and",
+     "f": 116
+    },
+    {
+     "w": "works",
+     "f": 123
+    },
+    {
+     "w": "out",
+     "f": 132
+    },
+    {
+     "w": "the",
+     "f": 136
+    },
+    {
+     "w": "real",
+     "f": 139
+    },
+    {
+     "w": "pay",
+     "f": 147
+    }
+   ]
+  },
+  {
+   "id": "sc3",
+   "scene": "scam",
+   "from": 1758,
+   "local": 444,
+   "dur": 118,
+   "src": "vo/sc3.mp3",
+   "text": "High risk. Eight red flags, two of them critical.",
+   "phrases": [
+    {
+     "text": "High risk.",
+     "start": 0.1,
+     "end": 1.199
+    },
+    {
+     "text": "Eight red flags, two of them critical.",
+     "start": 1.2,
+     "end": 3.538
+    }
+   ],
+   "words": [
+    {
+     "w": "High",
+     "f": 3
+    },
+    {
+     "w": "risk",
+     "f": 10
+    },
+    {
+     "w": "Eight",
+     "f": 36
+    },
+    {
+     "w": "red",
+     "f": 43
+    },
+    {
+     "w": "flags",
+     "f": 49
+    },
+    {
+     "w": "two",
+     "f": 73
+    },
+    {
+     "w": "of",
+     "f": 81
+    },
+    {
+     "w": "them",
+     "f": 84
+    },
+    {
+     "w": "critical",
+     "f": 90
+    }
+   ]
+  },
+  {
+   "id": "sc4",
+   "scene": "scam",
+   "from": 1890,
+   "local": 576,
+   "dur": 166,
+   "src": "vo/sc4.mp3",
+   "text": "Each flag is underlined inside your own message, so you can see exactly which words set it off.",
+   "phrases": [
+    {
+     "text": "Each flag is underlined inside your own message,",
+     "start": 0.087,
+     "end": 2.8360000000000003
+    },
+    {
+     "text": "so you can see exactly which words set it off.",
+     "start": 2.837,
+     "end": 5.162
+    }
+   ],
+   "words": [
+    {
+     "w": "Each",
+     "f": 3
+    },
+    {
+     "w": "flag",
+     "f": 10
+    },
+    {
+     "w": "is",
+     "f": 23
+    },
+    {
+     "w": "underlined",
+     "f": 30
+    },
+    {
+     "w": "inside",
+     "f": 45
+    },
+    {
+     "w": "your",
+     "f": 59
+    },
+    {
+     "w": "own",
+     "f": 63
+    },
+    {
+     "w": "message",
+     "f": 69
+    },
+    {
+     "w": "so",
+     "f": 85
+    },
+    {
+     "w": "you",
+     "f": 90
+    },
+    {
+     "w": "can",
+     "f": 94
+    },
+    {
+     "w": "see",
+     "f": 98
+    },
+    {
+     "w": "exactly",
+     "f": 104
+    },
+    {
+     "w": "which",
+     "f": 120
+    },
+    {
+     "w": "words",
+     "f": 127
+    },
+    {
+     "w": "set",
+     "f": 136
+    },
+    {
+     "w": "it",
+     "f": 141
+    },
+    {
+     "w": "off",
+     "f": 144
+    }
+   ]
+  },
+  {
+   "id": "sc5",
+   "scene": "scam",
+   "from": 2070,
+   "local": 756,
+   "dur": 178,
+   "src": "vo/sc5.mp3",
+   "text": "Here's the worst one: just lend us your bank account. Tap it, and the card explains why.",
+   "phrases": [
+    {
+     "text": "Here's the worst one:",
+     "start": 0.125,
+     "end": 1.5110000000000001
+    },
+    {
+     "text": "just lend us your bank account.",
+     "start": 1.512,
+     "end": 3.1870000000000003
+    },
+    {
+     "text": "Tap it, and the card explains why.",
+     "start": 3.188,
+     "end": 5.537
+    }
+   ],
+   "words": [
+    {
+     "w": "Here's",
+     "f": 4
+    },
+    {
+     "w": "the",
+     "f": 13
+    },
+    {
+     "w": "worst",
+     "f": 16
+    },
+    {
+     "w": "one",
+     "f": 25
+    },
+    {
+     "w": "just",
+     "f": 45
+    },
+    {
+     "w": "lend",
+     "f": 53
+    },
+    {
+     "w": "us",
+     "f": 58
+    },
+    {
+     "w": "your",
+     "f": 62
+    },
+    {
+     "w": "bank",
+     "f": 65
+    },
+    {
+     "w": "account",
+     "f": 71
+    },
+    {
+     "w": "Tap",
+     "f": 96
+    },
+    {
+     "w": "it",
+     "f": 105
+    },
+    {
+     "w": "and",
+     "f": 118
+    },
+    {
+     "w": "the",
+     "f": 123
+    },
+    {
+     "w": "card",
+     "f": 126
+    },
+    {
+     "w": "explains",
+     "f": 138
+    },
+    {
+     "w": "why",
+     "f": 153
+    }
+   ]
+  },
+  {
+   "id": "sc6",
+   "scene": "scam",
+   "from": 2258,
+   "local": 944,
+   "dur": 285,
+   "src": "vo/sc6.mp3",
+   "text": "Letting others move money through your account makes you a money mule. Money laundering carries up to 14 years in jail, and a HK$5M fine.",
+   "phrases": [
+    {
+     "text": "Letting others move money through your",
+     "start": 0.062,
+     "end": 1.762
+    },
+    {
+     "text": "account makes you a money mule.",
+     "start": 1.762,
+     "end": 3.762
+    },
+    {
+     "text": "Money laundering carries up to 14 years in jail,",
+     "start": 3.763,
+     "end": 6.986
+    },
+    {
+     "text": "and a HK$5M fine.",
+     "start": 6.987,
+     "end": 9.113
+    }
+   ],
+   "words": [
+    {
+     "w": "Letting",
+     "f": 2
+    },
+    {
+     "w": "others",
+     "f": 11
+    },
+    {
+     "w": "move",
+     "f": 22
+    },
+    {
+     "w": "money",
+     "f": 32
+    },
+    {
+     "w": "through",
+     "f": 43
+    },
+    {
+     "w": "your",
+     "f": 49
+    },
+    {
+     "w": "account",
+     "f": 53
+    },
+    {
+     "w": "makes",
+     "f": 66
+    },
+    {
+     "w": "you",
+     "f": 74
+    },
+    {
+     "w": "a",
+     "f": 77
+    },
+    {
+     "w": "money",
+     "f": 79
+    },
+    {
+     "w": "mule",
+     "f": 89
+    },
+    {
+     "w": "Money",
+     "f": 113
+    },
+    {
+     "w": "laundering",
+     "f": 122
+    },
+    {
+     "w": "carries",
+     "f": 136
+    },
+    {
+     "w": "up",
+     "f": 148
+    },
+    {
+     "w": "to",
+     "f": 153
+    },
+    {
+     "w": "fourteen",
+     "f": 155
+    },
+    {
+     "w": "years",
+     "f": 172
+    },
+    {
+     "w": "in",
+     "f": 181
+    },
+    {
+     "w": "jail",
+     "f": 184
+    },
+    {
+     "w": "and",
+     "f": 210
+    },
+    {
+     "w": "a",
+     "f": 219
+    },
+    {
+     "w": "five",
+     "f": 221
+    },
+    {
+     "w": "million",
+     "f": 238
+    },
+    {
+     "w": "dollar",
+     "f": 252
+    },
+    {
+     "w": "fine",
+     "f": 261
+    }
+   ]
+  },
+  {
+   "id": "sc7",
+   "scene": "scam",
+   "from": 2555,
+   "local": 1241,
+   "dur": 167,
+   "src": "vo/sc7.mp3",
+   "text": "Every card cites its source. This one comes from the Labour Department's guide for students.",
+   "phrases": [
+    {
+     "text": "Every card cites its source.",
+     "start": 0.087,
+     "end": 2.1870000000000003
+    },
+    {
+     "text": "This one comes from the",
+     "start": 2.188,
+     "end": 3.375
+    },
+    {
+     "text": "Labour Department's guide for students.",
+     "start": 3.375,
+     "end": 5.175
+    }
+   ],
+   "words": [
+    {
+     "w": "Every",
+     "f": 3
+    },
+    {
+     "w": "card",
+     "f": 12
+    },
+    {
+     "w": "cites",
+     "f": 24
+    },
+    {
+     "w": "its",
+     "f": 34
+    },
+    {
+     "w": "source",
+     "f": 38
+    },
+    {
+     "w": "This",
+     "f": 66
+    },
+    {
+     "w": "one",
+     "f": 74
+    },
+    {
+     "w": "comes",
+     "f": 82
+    },
+    {
+     "w": "from",
+     "f": 94
+    },
+    {
+     "w": "the",
+     "f": 99
+    },
+    {
+     "w": "Labour",
+     "f": 101
+    },
+    {
+     "w": "Department's",
+     "f": 111
+    },
+    {
+     "w": "guide",
+     "f": 126
+    },
+    {
+     "w": "for",
+     "f": 135
+    },
+    {
+     "w": "students",
+     "f": 138
+    }
+   ]
+  },
+  {
+   "id": "sc8",
+   "scene": "scam",
+   "from": 2736,
+   "local": 1422,
+   "dur": 229,
+   "src": "vo/sc8.mp3",
+   "text": "Then, what to do next: check the number on Scameter+, or call the Anti-Scam Helpline, 18222.",
+   "phrases": [
+    {
+     "text": "Then, what to do next:",
+     "start": 0.1,
+     "end": 1.8860000000000001
+    },
+    {
+     "text": "check the number on Scameter+,",
+     "start": 1.887,
+     "end": 3.8240000000000003
+    },
+    {
+     "text": "or call the Anti-Scam Helpline, 18222.",
+     "start": 3.825,
+     "end": 7.275
+    }
+   ],
+   "words": [
+    {
+     "w": "Then",
+     "f": 3
+    },
+    {
+     "w": "what",
+     "f": 27
+    },
+    {
+     "w": "to",
+     "f": 30
+    },
+    {
+     "w": "do",
+     "f": 32
+    },
+    {
+     "w": "next",
+     "f": 36
+    },
+    {
+     "w": "check",
+     "f": 57
+    },
+    {
+     "w": "the",
+     "f": 63
+    },
+    {
+     "w": "number",
+     "f": 66
+    },
+    {
+     "w": "on",
+     "f": 74
+    },
+    {
+     "w": "Scameter",
+     "f": 79
+    },
+    {
+     "w": "Plus",
+     "f": 91
+    },
+    {
+     "w": "or",
+     "f": 115
+    },
+    {
+     "w": "call",
+     "f": 120
+    },
+    {
+     "w": "the",
+     "f": 128
+    },
+    {
+     "w": "Anti-Scam",
+     "f": 132
+    },
+    {
+     "w": "Helpline",
+     "f": 152
+    },
+    {
+     "w": "one",
+     "f": 168
+    },
+    {
+     "w": "eight",
+     "f": 180
+    },
+    {
+     "w": "two",
+     "f": 191
+    },
+    {
+     "w": "two",
+     "f": 199
+    },
+    {
+     "w": "two",
+     "f": 206
+    }
+   ]
+  },
+  {
+   "id": "dl1",
+   "scene": "deal",
+   "from": 2987,
+   "local": 20,
+   "dur": 200,
+   "src": "vo/dl1.mp3",
+   "text": "Now the other message: a tutoring offer, written in Chinese, with the student's own note on travel.",
+   "phrases": [
+    {
+     "text": "Now the other message: a tutoring offer,",
+     "start": 0.087,
+     "end": 3.024
+    },
+    {
+     "text": "written in Chinese,",
+     "start": 3.025,
+     "end": 4.436999999999999
+    },
+    {
+     "text": "with the student's own note on travel.",
+     "start": 4.438,
+     "end": 6.287
+    }
+   ],
+   "words": [
+    {
+     "w": "Now",
+     "f": 3
+    },
+    {
+     "w": "the",
+     "f": 10
+    },
+    {
+     "w": "other",
+     "f": 14
+    },
+    {
+     "w": "message",
+     "f": 21
+    },
+    {
+     "w": "a",
+     "f": 53
+    },
+    {
+     "w": "tutoring",
+     "f": 55
+    },
+    {
+     "w": "offer",
+     "f": 68
+    },
+    {
+     "w": "written",
+     "f": 91
+    },
+    {
+     "w": "in",
+     "f": 99
+    },
+    {
+     "w": "Chinese",
+     "f": 104
+    },
+    {
+     "w": "with",
+     "f": 133
+    },
+    {
+     "w": "the",
+     "f": 137
+    },
+    {
+     "w": "student's",
+     "f": 140
+    },
+    {
+     "w": "own",
+     "f": 154
+    },
+    {
+     "w": "note",
+     "f": 162
+    },
+    {
+     "w": "on",
+     "f": 168
+    },
+    {
+     "w": "travel",
+     "f": 172
+    }
+   ]
+  },
+  {
+   "id": "dl2",
+   "scene": "deal",
+   "from": 3207,
+   "local": 240,
+   "dur": 127,
+   "src": "vo/dl2.mp3",
+   "text": "No major red flags found. Notice it never says safe.",
+   "phrases": [
+    {
+     "text": "No major red flags found.",
+     "start": 0.087,
+     "end": 2.274
+    },
+    {
+     "text": "Notice it never says safe.",
+     "start": 2.275,
+     "end": 3.863
+    }
+   ],
+   "words": [
+    {
+     "w": "No",
+     "f": 3
+    },
+    {
+     "w": "major",
+     "f": 12
+    },
+    {
+     "w": "red",
+     "f": 24
+    },
+    {
+     "w": "flags",
+     "f": 30
+    },
+    {
+     "w": "found",
+     "f": 43
+    },
+    {
+     "w": "Notice",
+     "f": 68
+    },
+    {
+     "w": "it",
+     "f": 80
+    },
+    {
+     "w": "never",
+     "f": 83
+    },
+    {
+     "w": "says",
+     "f": 94
+    },
+    {
+     "w": "safe",
+     "f": 102
+    }
+   ]
+  },
+  {
+   "id": "dl3",
+   "scene": "deal",
+   "from": 3348,
+   "local": 381,
+   "dur": 300,
+   "src": "vo/dl3.mp3",
+   "text": "But is it worth it? True Pay counts what the ad leaves out: an hour of unpaid prep per lesson, a fifty-minute round trip, and HK$24 in fares.",
+   "phrases": [
+    {
+     "text": "But is it worth it?",
+     "start": 0.075,
+     "end": 1.362
+    },
+    {
+     "text": "True Pay counts what the ad leaves out:",
+     "start": 1.363,
+     "end": 3.849
+    },
+    {
+     "text": "an hour of unpaid prep per lesson,",
+     "start": 3.85,
+     "end": 6.2989999999999995
+    },
+    {
+     "text": "a fifty-minute round trip, and HK$24 in fares.",
+     "start": 6.3,
+     "end": 9.638
+    }
+   ],
+   "words": [
+    {
+     "w": "But",
+     "f": 2
+    },
+    {
+     "w": "is",
+     "f": 5
+    },
+    {
+     "w": "it",
+     "f": 8
+    },
+    {
+     "w": "worth",
+     "f": 12
+    },
+    {
+     "w": "it",
+     "f": 21
+    },
+    {
+     "w": "True",
+     "f": 41
+    },
+    {
+     "w": "Pay",
+     "f": 49
+    },
+    {
+     "w": "counts",
+     "f": 57
+    },
+    {
+     "w": "what",
+     "f": 69
+    },
+    {
+     "w": "the",
+     "f": 73
+    },
+    {
+     "w": "ad",
+     "f": 76
+    },
+    {
+     "w": "leaves",
+     "f": 84
+    },
+    {
+     "w": "out",
+     "f": 91
+    },
+    {
+     "w": "an",
+     "f": 116
+    },
+    {
+     "w": "hour",
+     "f": 120
+    },
+    {
+     "w": "of",
+     "f": 132
+    },
+    {
+     "w": "unpaid",
+     "f": 140
+    },
+    {
+     "w": "prep",
+     "f": 154
+    },
+    {
+     "w": "per",
+     "f": 161
+    },
+    {
+     "w": "lesson",
+     "f": 165
+    },
+    {
+     "w": "a",
+     "f": 189
+    },
+    {
+     "w": "fifty-minute",
+     "f": 190
+    },
+    {
+     "w": "round",
+     "f": 209
+    },
+    {
+     "w": "trip",
+     "f": 216
+    },
+    {
+     "w": "and",
+     "f": 234
+    },
+    {
+     "w": "twenty-four",
+     "f": 241
+    },
+    {
+     "w": "dollars",
+     "f": 256
+    },
+    {
+     "w": "in",
+     "f": 269
+    },
+    {
+     "w": "fares",
+     "f": 273
+    }
+   ]
+  },
+  {
+   "id": "dl4",
+   "scene": "deal",
+   "from": 3660,
+   "local": 693,
+   "dur": 355,
+   "src": "vo/dl4.mp3",
+   "text": "Advertised: HK$100.0 an hour. Real: HK$37.8. That's 62% less than it looks, and below the HK$43.1 minimum-wage benchmark.",
+   "phrases": [
+    {
+     "text": "Advertised: HK$100.0 an hour.",
+     "start": 0.087,
+     "end": 2.874
+    },
+    {
+     "text": "Real: HK$37.8.",
+     "start": 2.875,
+     "end": 5.774
+    },
+    {
+     "text": "That's 62% less than it looks,",
+     "start": 5.775,
+     "end": 8.036000000000001
+    },
+    {
+     "text": "and below the HK$43.1 minimum-wage benchmark.",
+     "start": 8.037,
+     "end": 11.488
+    }
+   ],
+   "words": [
+    {
+     "w": "Advertised",
+     "f": 3
+    },
+    {
+     "w": "a",
+     "f": 37
+    },
+    {
+     "w": "hundred",
+     "f": 38
+    },
+    {
+     "w": "dollars",
+     "f": 51
+    },
+    {
+     "w": "an",
+     "f": 60
+    },
+    {
+     "w": "hour",
+     "f": 63
+    },
+    {
+     "w": "Real",
+     "f": 86
+    },
+    {
+     "w": "thirty-seven",
+     "f": 118
+    },
+    {
+     "w": "dollars",
+     "f": 136
+    },
+    {
+     "w": "eighty",
+     "f": 150
+    },
+    {
+     "w": "That's",
+     "f": 173
+    },
+    {
+     "w": "sixty-two",
+     "f": 182
+    },
+    {
+     "w": "percent",
+     "f": 198
+    },
+    {
+     "w": "less",
+     "f": 212
+    },
+    {
+     "w": "than",
+     "f": 219
+    },
+    {
+     "w": "it",
+     "f": 223
+    },
+    {
+     "w": "looks",
+     "f": 226
+    },
+    {
+     "w": "and",
+     "f": 241
+    },
+    {
+     "w": "below",
+     "f": 249
+    },
+    {
+     "w": "the",
+     "f": 261
+    },
+    {
+     "w": "forty-three",
+     "f": 265
+    },
+    {
+     "w": "dollars",
+     "f": 280
+    },
+    {
+     "w": "ten",
+     "f": 296
+    },
+    {
+     "w": "minimum-wage",
+     "f": 307
+    },
+    {
+     "w": "benchmark",
+     "f": 326
+    }
+   ]
+  },
+  {
+   "id": "dl5",
+   "scene": "deal",
+   "from": 4033,
+   "local": 1066,
+   "dur": 349,
+   "src": "vo/dl5.mp3",
+   "text": "Every number is editable. Set the fare to zero, and it recalculates instantly: HK$45.0 an hour. Even with free travel, it's only just above the line.",
+   "phrases": [
+    {
+     "text": "Every number is editable.",
+     "start": 0.1,
+     "end": 1.987
+    },
+    {
+     "text": "Set the fare to zero, and it recalculates instantly:",
+     "start": 1.988,
+     "end": 6.087
+    },
+    {
+     "text": "HK$45.0 an hour.",
+     "start": 6.088,
+     "end": 7.936999999999999
+    },
+    {
+     "text": "Even with free travel,",
+     "start": 7.938,
+     "end": 9.511000000000001
+    },
+    {
+     "text": "it's only just above the line.",
+     "start": 9.512,
+     "end": 11.25
+    }
+   ],
+   "words": [
+    {
+     "w": "Every",
+     "f": 3
+    },
+    {
+     "w": "number",
+     "f": 11
+    },
+    {
+     "w": "is",
+     "f": 22
+    },
+    {
+     "w": "editable",
+     "f": 32
+    },
+    {
+     "w": "Set",
+     "f": 60
+    },
+    {
+     "w": "the",
+     "f": 69
+    },
+    {
+     "w": "fare",
+     "f": 72
+    },
+    {
+     "w": "to",
+     "f": 82
+    },
+    {
+     "w": "zero",
+     "f": 84
+    },
+    {
+     "w": "and",
+     "f": 111
+    },
+    {
+     "w": "it",
+     "f": 119
+    },
+    {
+     "w": "recalculates",
+     "f": 125
+    },
+    {
+     "w": "instantly",
+     "f": 151
+    },
+    {
+     "w": "forty-five",
+     "f": 183
+    },
+    {
+     "w": "dollars",
+     "f": 201
+    },
+    {
+     "w": "an",
+     "f": 212
+    },
+    {
+     "w": "hour",
+     "f": 214
+    },
+    {
+     "w": "Even",
+     "f": 238
+    },
+    {
+     "w": "with",
+     "f": 246
+    },
+    {
+     "w": "free",
+     "f": 250
+    },
+    {
+     "w": "travel",
+     "f": 259
+    },
+    {
+     "w": "it's",
+     "f": 285
+    },
+    {
+     "w": "only",
+     "f": 294
+    },
+    {
+     "w": "just",
+     "f": 305
+    },
+    {
+     "w": "above",
+     "f": 315
+    },
+    {
+     "w": "the",
+     "f": 322
+    },
+    {
+     "w": "line",
+     "f": 325
+    }
+   ]
+  },
+  {
+   "id": "dl6",
+   "scene": "deal",
+   "from": 4396,
+   "local": 1429,
+   "dur": 183,
+   "src": "vo/dl6.mp3",
+   "text": "Plan fit turns pay into time: 17 weeks of lessons to save HK$5,000.",
+   "phrases": [
+    {
+     "text": "Plan fit turns pay into time:",
+     "start": 0.087,
+     "end": 2.549
+    },
+    {
+     "text": "17 weeks of lessons to save HK$5,000.",
+     "start": 2.55,
+     "end": 5.725
+    }
+   ],
+   "words": [
+    {
+     "w": "Plan",
+     "f": 3
+    },
+    {
+     "w": "fit",
+     "f": 13
+    },
+    {
+     "w": "turns",
+     "f": 23
+    },
+    {
+     "w": "pay",
+     "f": 34
+    },
+    {
+     "w": "into",
+     "f": 42
+    },
+    {
+     "w": "time",
+     "f": 48
+    },
+    {
+     "w": "seventeen",
+     "f": 76
+    },
+    {
+     "w": "weeks",
+     "f": 91
+    },
+    {
+     "w": "of",
+     "f": 99
+    },
+    {
+     "w": "lessons",
+     "f": 101
+    },
+    {
+     "w": "to",
+     "f": 117
+    },
+    {
+     "w": "save",
+     "f": 121
+    },
+    {
+     "w": "five",
+     "f": 133
+    },
+    {
+     "w": "thousand",
+     "f": 144
+    },
+    {
+     "w": "dollars",
+     "f": 156
+    }
+   ]
+  },
+  {
+   "id": "zh1",
+   "scene": "zh",
+   "from": 4601,
+   "local": 20,
+   "dur": 165,
+   "src": "vo/zh1.mp3",
+   "text": "GigCheck is bilingual. Messages can be English, Chinese, or a mix.",
+   "phrases": [
+    {
+     "text": "GigCheck is bilingual.",
+     "start": 0.087,
+     "end": 2.049
+    },
+    {
+     "text": "Messages can be English, Chinese, or a mix.",
+     "start": 2.05,
+     "end": 5.138
+    }
+   ],
+   "words": [
+    {
+     "w": "GigCheck",
+     "f": 3
+    },
+    {
+     "w": "is",
+     "f": 22
+    },
+    {
+     "w": "bilingual",
+     "f": 28
+    },
+    {
+     "w": "Messages",
+     "f": 61
+    },
+    {
+     "w": "can",
+     "f": 80
+    },
+    {
+     "w": "be",
+     "f": 85
+    },
+    {
+     "w": "English",
+     "f": 91
+    },
+    {
+     "w": "Chinese",
+     "f": 107
+    },
+    {
+     "w": "or",
+     "f": 132
+    },
+    {
+     "w": "a",
+     "f": 138
+    },
+    {
+     "w": "mix",
+     "f": 139
+    }
+   ]
+  },
+  {
+   "id": "zh2",
+   "scene": "zh",
+   "from": 4776,
+   "local": 195,
+   "dur": 212,
+   "src": "vo/zh2.mp3",
+   "text": "One tap on the language switch, and the whole interface changes to Hong Kong Traditional Chinese, without a reload.",
+   "phrases": [
+    {
+     "text": "One tap on the language switch,",
+     "start": 0.087,
+     "end": 1.749
+    },
+    {
+     "text": "and the whole interface changes",
+     "start": 1.75,
+     "end": 3.413
+    },
+    {
+     "text": "to Hong Kong Traditional Chinese, without a reload.",
+     "start": 3.413,
+     "end": 6.688
+    }
+   ],
+   "words": [
+    {
+     "w": "One",
+     "f": 3
+    },
+    {
+     "w": "tap",
+     "f": 9
+    },
+    {
+     "w": "on",
+     "f": 18
+    },
+    {
+     "w": "the",
+     "f": 20
+    },
+    {
+     "w": "language",
+     "f": 22
+    },
+    {
+     "w": "switch",
+     "f": 33
+    },
+    {
+     "w": "and",
+     "f": 52
+    },
+    {
+     "w": "the",
+     "f": 59
+    },
+    {
+     "w": "whole",
+     "f": 61
+    },
+    {
+     "w": "interface",
+     "f": 71
+    },
+    {
+     "w": "changes",
+     "f": 88
+    },
+    {
+     "w": "to",
+     "f": 102
+    },
+    {
+     "w": "Hong",
+     "f": 105
+    },
+    {
+     "w": "Kong",
+     "f": 116
+    },
+    {
+     "w": "Traditional",
+     "f": 128
+    },
+    {
+     "w": "Chinese",
+     "f": 142
+    },
+    {
+     "w": "without",
+     "f": 170
+    },
+    {
+     "w": "a",
+     "f": 180
+    },
+    {
+     "w": "reload",
+     "f": 181
+    }
+   ]
+  },
+  {
+   "id": "zh3",
+   "scene": "zh",
+   "from": 5002,
+   "local": 421,
+   "dur": 186,
+   "src": "vo/zh3.mp3",
+   "text": "The verdict, True Pay and next steps all follow, so students can check in the language they think in.",
+   "phrases": [
+    {
+     "text": "The verdict, True Pay and next steps all follow,",
+     "start": 0.087,
+     "end": 3.524
+    },
+    {
+     "text": "so students can check in the language they think in.",
+     "start": 3.525,
+     "end": 5.812
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "f": 3
+    },
+    {
+     "w": "verdict",
+     "f": 5
+    },
+    {
+     "w": "True",
+     "f": 26
+    },
+    {
+     "w": "Pay",
+     "f": 34
+    },
+    {
+     "w": "and",
+     "f": 48
+    },
+    {
+     "w": "next",
+     "f": 53
+    },
+    {
+     "w": "steps",
+     "f": 60
+    },
+    {
+     "w": "all",
+     "f": 71
+    },
+    {
+     "w": "follow",
+     "f": 78
+    },
+    {
+     "w": "so",
+     "f": 106
+    },
+    {
+     "w": "students",
+     "f": 112
+    },
+    {
+     "w": "can",
+     "f": 125
+    },
+    {
+     "w": "check",
+     "f": 130
+    },
+    {
+     "w": "in",
+     "f": 137
+    },
+    {
+     "w": "the",
+     "f": 139
+    },
+    {
+     "w": "language",
+     "f": 142
+    },
+    {
+     "w": "they",
+     "f": 156
+    },
+    {
+     "w": "think",
+     "f": 160
+    },
+    {
+     "w": "in",
+     "f": 167
+    }
+   ]
+  },
+  {
+   "id": "hw1",
+   "scene": "how",
+   "from": 5210,
+   "local": 20,
+   "dur": 136,
+   "src": "vo/hw1.mp3",
+   "text": "So how does it decide? The AI reads, and the rules decide.",
+   "phrases": [
+    {
+     "text": "So how does it decide?",
+     "start": 0.087,
+     "end": 1.8110000000000002
+    },
+    {
+     "text": "The AI reads, and the rules decide.",
+     "start": 1.812,
+     "end": 4.175
+    }
+   ],
+   "words": [
+    {
+     "w": "So",
+     "f": 3
+    },
+    {
+     "w": "how",
+     "f": 11
+    },
+    {
+     "w": "does",
+     "f": 18
+    },
+    {
+     "w": "it",
+     "f": 22
+    },
+    {
+     "w": "decide",
+     "f": 25
+    },
+    {
+     "w": "The",
+     "f": 54
+    },
+    {
+     "w": "AI",
+     "f": 58
+    },
+    {
+     "w": "reads",
+     "f": 70
+    },
+    {
+     "w": "and",
+     "f": 91
+    },
+    {
+     "w": "the",
+     "f": 95
+    },
+    {
+     "w": "rules",
+     "f": 98
+    },
+    {
+     "w": "decide",
+     "f": 109
+    }
+   ]
+  },
+  {
+   "id": "hw2",
+   "scene": "how",
+   "from": 5360,
+   "local": 170,
+   "dur": 206,
+   "src": "vo/hw2.mp3",
+   "text": "Claude only extracts facts, like pay, hours and costs, plus exact quotes from the message.",
+   "phrases": [
+    {
+     "text": "Claude only extracts facts, like pay,",
+     "start": 0.1,
+     "end": 3.162
+    },
+    {
+     "text": "hours and costs, plus exact quotes from the message.",
+     "start": 3.163,
+     "end": 6.5
+    }
+   ],
+   "words": [
+    {
+     "w": "Claude",
+     "f": 3
+    },
+    {
+     "w": "only",
+     "f": 16
+    },
+    {
+     "w": "extracts",
+     "f": 25
+    },
+    {
+     "w": "facts",
+     "f": 41
+    },
+    {
+     "w": "like",
+     "f": 60
+    },
+    {
+     "w": "pay",
+     "f": 68
+    },
+    {
+     "w": "hours",
+     "f": 95
+    },
+    {
+     "w": "and",
+     "f": 109
+    },
+    {
+     "w": "costs",
+     "f": 113
+    },
+    {
+     "w": "plus",
+     "f": 141
+    },
+    {
+     "w": "exact",
+     "f": 149
+    },
+    {
+     "w": "quotes",
+     "f": 161
+    },
+    {
+     "w": "from",
+     "f": 171
+    },
+    {
+     "w": "the",
+     "f": 176
+    },
+    {
+     "w": "message",
+     "f": 178
+    }
+   ]
+  },
+  {
+   "id": "hw3",
+   "scene": "how",
+   "from": 5576,
+   "local": 386,
+   "dur": 166,
+   "src": "vo/hw3.mp3",
+   "text": "Every quote is checked against the original text. If it isn't really there, it's thrown away.",
+   "phrases": [
+    {
+     "text": "Every quote is checked against the original text.",
+     "start": 0.1,
+     "end": 3.149
+    },
+    {
+     "text": "If it isn't really there, it's thrown away.",
+     "start": 3.15,
+     "end": 5.175
+    }
+   ],
+   "words": [
+    {
+     "w": "Every",
+     "f": 3
+    },
+    {
+     "w": "quote",
+     "f": 11
+    },
+    {
+     "w": "is",
+     "f": 27
+    },
+    {
+     "w": "checked",
+     "f": 32
+    },
+    {
+     "w": "against",
+     "f": 43
+    },
+    {
+     "w": "the",
+     "f": 51
+    },
+    {
+     "w": "original",
+     "f": 53
+    },
+    {
+     "w": "text",
+     "f": 68
+    },
+    {
+     "w": "If",
+     "f": 94
+    },
+    {
+     "w": "it",
+     "f": 98
+    },
+    {
+     "w": "isn't",
+     "f": 100
+    },
+    {
+     "w": "really",
+     "f": 108
+    },
+    {
+     "w": "there",
+     "f": 117
+    },
+    {
+     "w": "it's",
+     "f": 127
+    },
+    {
+     "w": "thrown",
+     "f": 133
+    },
+    {
+     "w": "away",
+     "f": 142
+    }
+   ]
+  },
+  {
+   "id": "hw4",
+   "scene": "how",
+   "from": 5752,
+   "local": 562,
+   "dur": 249,
+   "src": "vo/hw4.mp3",
+   "text": "Then a fixed rulebook of twelve Hong Kong red flags, each with an official source, sets the score. The AI never does.",
+   "phrases": [
+    {
+     "text": "Then a fixed rulebook of twelve Hong Kong red flags,",
+     "start": 0.1,
+     "end": 3.762
+    },
+    {
+     "text": "each with an official source, sets the score.",
+     "start": 3.763,
+     "end": 6.637
+    },
+    {
+     "text": "The AI never does.",
+     "start": 6.638,
+     "end": 7.9
+    }
+   ],
+   "words": [
+    {
+     "w": "Then",
+     "f": 3
+    },
+    {
+     "w": "a",
+     "f": 8
+    },
+    {
+     "w": "fixed",
+     "f": 10
+    },
+    {
+     "w": "rulebook",
+     "f": 22
+    },
+    {
+     "w": "of",
+     "f": 38
+    },
+    {
+     "w": "twelve",
+     "f": 43
+    },
+    {
+     "w": "Hong",
+     "f": 55
+    },
+    {
+     "w": "Kong",
+     "f": 64
+    },
+    {
+     "w": "red",
+     "f": 75
+    },
+    {
+     "w": "flags",
+     "f": 81
+    },
+    {
+     "w": "each",
+     "f": 113
+    },
+    {
+     "w": "with",
+     "f": 121
+    },
+    {
+     "w": "an",
+     "f": 125
+    },
+    {
+     "w": "official",
+     "f": 127
+    },
+    {
+     "w": "source",
+     "f": 140
+    },
+    {
+     "w": "sets",
+     "f": 164
+    },
+    {
+     "w": "the",
+     "f": 171
+    },
+    {
+     "w": "score",
+     "f": 174
+    },
+    {
+     "w": "The",
+     "f": 199
+    },
+    {
+     "w": "AI",
+     "f": 203
+    },
+    {
+     "w": "never",
+     "f": 212
+    },
+    {
+     "w": "does",
+     "f": 222
+    }
+   ]
+  },
+  {
+   "id": "hw5",
+   "scene": "how",
+   "from": 6011,
+   "local": 821,
+   "dur": 108,
+   "src": "vo/hw5.mp3",
+   "text": "And if the AI is down, the rules still answer.",
+   "phrases": [
+    {
+     "text": "And if the AI is down, the rules still answer.",
+     "start": 0.1,
+     "end": 3.212
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "f": 3
+    },
+    {
+     "w": "if",
+     "f": 9
+    },
+    {
+     "w": "the",
+     "f": 13
+    },
+    {
+     "w": "AI",
+     "f": 15
+    },
+    {
+     "w": "is",
+     "f": 27
+    },
+    {
+     "w": "down",
+     "f": 32
+    },
+    {
+     "w": "the",
+     "f": 57
+    },
+    {
+     "w": "rules",
+     "f": 59
+    },
+    {
+     "w": "still",
+     "f": 71
+    },
+    {
+     "w": "answer",
+     "f": 82
+    }
+   ]
+  },
+  {
+   "id": "pr1",
+   "scene": "proof",
+   "from": 6139,
+   "local": 20,
+   "dur": 211,
+   "src": "vo/pr1.mp3",
+   "text": "But do we need the AI at all? We tested on a blind set, written after the final version and never tuned on.",
+   "phrases": [
+    {
+     "text": "But do we need the AI at all?",
+     "start": 0.075,
+     "end": 1.7610000000000001
+    },
+    {
+     "text": "We tested on a blind set,",
+     "start": 1.762,
+     "end": 3.9490000000000003
+    },
+    {
+     "text": "written after the final version and never tuned on.",
+     "start": 3.95,
+     "end": 6.65
+    }
+   ],
+   "words": [
+    {
+     "w": "But",
+     "f": 2
+    },
+    {
+     "w": "do",
+     "f": 6
+    },
+    {
+     "w": "we",
+     "f": 9
+    },
+    {
+     "w": "need",
+     "f": 14
+    },
+    {
+     "w": "the",
+     "f": 19
+    },
+    {
+     "w": "AI",
+     "f": 21
+    },
+    {
+     "w": "at",
+     "f": 30
+    },
+    {
+     "w": "all",
+     "f": 33
+    },
+    {
+     "w": "We",
+     "f": 53
+    },
+    {
+     "w": "tested",
+     "f": 58
+    },
+    {
+     "w": "on",
+     "f": 75
+    },
+    {
+     "w": "a",
+     "f": 79
+    },
+    {
+     "w": "blind",
+     "f": 81
+    },
+    {
+     "w": "set",
+     "f": 93
+    },
+    {
+     "w": "written",
+     "f": 118
+    },
+    {
+     "w": "after",
+     "f": 129
+    },
+    {
+     "w": "the",
+     "f": 136
+    },
+    {
+     "w": "final",
+     "f": 140
+    },
+    {
+     "w": "version",
+     "f": 151
+    },
+    {
+     "w": "and",
+     "f": 167
+    },
+    {
+     "w": "never",
+     "f": 172
+    },
+    {
+     "w": "tuned",
+     "f": 181
+    },
+    {
+     "w": "on",
+     "f": 190
+    }
+   ]
+  },
+  {
+   "id": "pr2",
+   "scene": "proof",
+   "from": 6362,
+   "local": 243,
+   "dur": 263,
+   "src": "vo/pr2.mp3",
+   "text": "Rules alone caught zero of six scams. AI plus rules caught six of six, with one false alarm in four legitimate messages.",
+   "phrases": [
+    {
+     "text": "Rules alone caught zero of six scams.",
+     "start": 0.05,
+     "end": 3.024
+    },
+    {
+     "text": "AI plus rules caught six of six,",
+     "start": 3.025,
+     "end": 5.512
+    },
+    {
+     "text": "with one false alarm in four legitimate messages.",
+     "start": 5.513,
+     "end": 8.4
+    }
+   ],
+   "words": [
+    {
+     "w": "Rules",
+     "f": 2
+    },
+    {
+     "w": "alone",
+     "f": 12
+    },
+    {
+     "w": "caught",
+     "f": 24
+    },
+    {
+     "w": "zero",
+     "f": 34
+    },
+    {
+     "w": "of",
+     "f": 47
+    },
+    {
+     "w": "six",
+     "f": 51
+    },
+    {
+     "w": "scams",
+     "f": 60
+    },
+    {
+     "w": "AI",
+     "f": 91
+    },
+    {
+     "w": "plus",
+     "f": 102
+    },
+    {
+     "w": "rules",
+     "f": 113
+    },
+    {
+     "w": "caught",
+     "f": 123
+    },
+    {
+     "w": "six",
+     "f": 132
+    },
+    {
+     "w": "of",
+     "f": 138
+    },
+    {
+     "w": "six",
+     "f": 141
+    },
+    {
+     "w": "with",
+     "f": 165
+    },
+    {
+     "w": "one",
+     "f": 171
+    },
+    {
+     "w": "false",
+     "f": 180
+    },
+    {
+     "w": "alarm",
+     "f": 189
+    },
+    {
+     "w": "in",
+     "f": 204
+    },
+    {
+     "w": "four",
+     "f": 209
+    },
+    {
+     "w": "legitimate",
+     "f": 218
+    },
+    {
+     "w": "messages",
+     "f": 231
+    }
+   ]
+  },
+  {
+   "id": "pr3",
+   "scene": "proof",
+   "from": 6639,
+   "local": 520,
+   "dur": 172,
+   "src": "vo/pr3.mp3",
+   "text": "The verdict: the AI catches new wording, and the rules keep every answer explainable.",
+   "phrases": [
+    {
+     "text": "The verdict: the AI catches new wording,",
+     "start": 0.087,
+     "end": 2.974
+    },
+    {
+     "text": "and the rules keep every answer explainable.",
+     "start": 2.975,
+     "end": 5.35
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "f": 3
+    },
+    {
+     "w": "verdict",
+     "f": 4
+    },
+    {
+     "w": "the",
+     "f": 28
+    },
+    {
+     "w": "AI",
+     "f": 32
+    },
+    {
+     "w": "catches",
+     "f": 44
+    },
+    {
+     "w": "new",
+     "f": 59
+    },
+    {
+     "w": "wording",
+     "f": 66
+    },
+    {
+     "w": "and",
+     "f": 89
+    },
+    {
+     "w": "the",
+     "f": 93
+    },
+    {
+     "w": "rules",
+     "f": 96
+    },
+    {
+     "w": "keep",
+     "f": 108
+    },
+    {
+     "w": "every",
+     "f": 119
+    },
+    {
+     "w": "answer",
+     "f": 130
+    },
+    {
+     "w": "explainable",
+     "f": 139
+    }
+   ]
+  },
+  {
+   "id": "fs1",
+   "scene": "feasible",
+   "from": 6833,
+   "local": 20,
+   "dur": 207,
+   "src": "vo/fs1.mp3",
+   "text": "It's cheap to run: about HK$0.056 per check, measured, and HK$0 for hosting.",
+   "phrases": [
+    {
+     "text": "It's cheap to run: about HK$0.056 per check,",
+     "start": 0.1,
+     "end": 4.324
+    },
+    {
+     "text": "measured, and HK$0 for hosting.",
+     "start": 4.325,
+     "end": 6.525
+    }
+   ],
+   "words": [
+    {
+     "w": "It's",
+     "f": 3
+    },
+    {
+     "w": "cheap",
+     "f": 9
+    },
+    {
+     "w": "to",
+     "f": 16
+    },
+    {
+     "w": "run",
+     "f": 20
+    },
+    {
+     "w": "about",
+     "f": 45
+    },
+    {
+     "w": "five",
+     "f": 53
+    },
+    {
+     "w": "point",
+     "f": 64
+    },
+    {
+     "w": "six",
+     "f": 72
+    },
+    {
+     "w": "Hong",
+     "f": 80
+    },
+    {
+     "w": "Kong",
+     "f": 87
+    },
+    {
+     "w": "cents",
+     "f": 99
+    },
+    {
+     "w": "per",
+     "f": 108
+    },
+    {
+     "w": "check",
+     "f": 112
+    },
+    {
+     "w": "measured",
+     "f": 130
+    },
+    {
+     "w": "and",
+     "f": 154
+    },
+    {
+     "w": "zero",
+     "f": 160
+    },
+    {
+     "w": "for",
+     "f": 175
+    },
+    {
+     "w": "hosting",
+     "f": 179
+    }
+   ]
+  },
+  {
+   "id": "fs2",
+   "scene": "feasible",
+   "from": 7050,
+   "local": 237,
+   "dur": 235,
+   "src": "vo/fs2.mp3",
+   "text": "A typical answer takes about three seconds. There are no accounts, nothing is stored, and message text never reaches the logs.",
+   "phrases": [
+    {
+     "text": "A typical answer takes about three seconds.",
+     "start": 0.087,
+     "end": 2.974
+    },
+    {
+     "text": "There are no accounts, nothing is stored,",
+     "start": 2.975,
+     "end": 5.186999999999999
+    },
+    {
+     "text": "and message text never reaches the logs.",
+     "start": 5.188,
+     "end": 7.463
+    }
+   ],
+   "words": [
+    {
+     "w": "A",
+     "f": 3
+    },
+    {
+     "w": "typical",
+     "f": 5
+    },
+    {
+     "w": "answer",
+     "f": 21
+    },
+    {
+     "w": "takes",
+     "f": 32
+    },
+    {
+     "w": "about",
+     "f": 41
+    },
+    {
+     "w": "three",
+     "f": 49
+    },
+    {
+     "w": "seconds",
+     "f": 58
+    },
+    {
+     "w": "There",
+     "f": 89
+    },
+    {
+     "w": "are",
+     "f": 93
+    },
+    {
+     "w": "no",
+     "f": 95
+    },
+    {
+     "w": "accounts",
+     "f": 102
+    },
+    {
+     "w": "nothing",
+     "f": 124
+    },
+    {
+     "w": "is",
+     "f": 134
+    },
+    {
+     "w": "stored",
+     "f": 138
+    },
+    {
+     "w": "and",
+     "f": 156
+    },
+    {
+     "w": "message",
+     "f": 160
+    },
+    {
+     "w": "text",
+     "f": 175
+    },
+    {
+     "w": "never",
+     "f": 186
+    },
+    {
+     "w": "reaches",
+     "f": 196
+    },
+    {
+     "w": "the",
+     "f": 205
+    },
+    {
+     "w": "logs",
+     "f": 208
+    }
+   ]
+  },
+  {
+   "id": "fs3",
+   "scene": "feasible",
+   "from": 7295,
+   "local": 482,
+   "dur": 150,
+   "src": "vo/fs3.mp3",
+   "text": "47 unit and integration tests and seven browser tests pass.",
+   "phrases": [
+    {
+     "text": "47 unit and integration tests",
+     "start": 0.188,
+     "end": 2.662
+    },
+    {
+     "text": "and seven browser tests pass.",
+     "start": 2.663,
+     "end": 4.625
+    }
+   ],
+   "words": [
+    {
+     "w": "Forty-seven",
+     "f": 6
+    },
+    {
+     "w": "unit",
+     "f": 22
+    },
+    {
+     "w": "and",
+     "f": 36
+    },
+    {
+     "w": "integration",
+     "f": 42
+    },
+    {
+     "w": "tests",
+     "f": 59
+    },
+    {
+     "w": "and",
+     "f": 80
+    },
+    {
+     "w": "seven",
+     "f": 89
+    },
+    {
+     "w": "browser",
+     "f": 102
+    },
+    {
+     "w": "tests",
+     "f": 113
+    },
+    {
+     "w": "pass",
+     "f": 123
+    }
+   ]
+  },
+  {
+   "id": "fs4",
+   "scene": "feasible",
+   "from": 7455,
+   "local": 642,
+   "dur": 180,
+   "src": "vo/fs4.mp3",
+   "text": "The plan: free for students, shared through university careers and student-affairs offices.",
+   "phrases": [
+    {
+     "text": "The plan: free for students,",
+     "start": 0.087,
+     "end": 2.249
+    },
+    {
+     "text": "shared through university careers",
+     "start": 2.25,
+     "end": 4.087
+    },
+    {
+     "text": "and student-affairs offices.",
+     "start": 4.088,
+     "end": 5.625
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "f": 3
+    },
+    {
+     "w": "plan",
+     "f": 5
+    },
+    {
+     "w": "free",
+     "f": 33
+    },
+    {
+     "w": "for",
+     "f": 40
+    },
+    {
+     "w": "students",
+     "f": 45
+    },
+    {
+     "w": "shared",
+     "f": 68
+    },
+    {
+     "w": "through",
+     "f": 80
+    },
+    {
+     "w": "university",
+     "f": 86
+    },
+    {
+     "w": "careers",
+     "f": 104
+    },
+    {
+     "w": "and",
+     "f": 123
+    },
+    {
+     "w": "student-affairs",
+     "f": 129
+    },
+    {
+     "w": "offices",
+     "f": 149
+    }
+   ]
+  },
+  {
+   "id": "ln1",
+   "scene": "learned",
+   "from": 7657,
+   "local": 20,
+   "dur": 212,
+   "src": "vo/ln1.mp3",
+   "text": "What we learned: version one's biggest problem was false alarms, not misses. Version two fixed them.",
+   "phrases": [
+    {
+     "text": "What we learned:",
+     "start": 0.087,
+     "end": 1.336
+    },
+    {
+     "text": "version one's biggest problem was false alarms,",
+     "start": 1.337,
+     "end": 4.149
+    },
+    {
+     "text": "not misses.",
+     "start": 4.15,
+     "end": 5.399
+    },
+    {
+     "text": "Version two fixed them.",
+     "start": 5.4,
+     "end": 6.688
+    }
+   ],
+   "words": [
+    {
+     "w": "What",
+     "f": 3
+    },
+    {
+     "w": "we",
+     "f": 7
+    },
+    {
+     "w": "learned",
+     "f": 10
+    },
+    {
+     "w": "version",
+     "f": 40
+    },
+    {
+     "w": "one's",
+     "f": 51
+    },
+    {
+     "w": "biggest",
+     "f": 62
+    },
+    {
+     "w": "problem",
+     "f": 74
+    },
+    {
+     "w": "was",
+     "f": 86
+    },
+    {
+     "w": "false",
+     "f": 91
+    },
+    {
+     "w": "alarms",
+     "f": 100
+    },
+    {
+     "w": "not",
+     "f": 125
+    },
+    {
+     "w": "misses",
+     "f": 133
+    },
+    {
+     "w": "Version",
+     "f": 162
+    },
+    {
+     "w": "two",
+     "f": 176
+    },
+    {
+     "w": "fixed",
+     "f": 184
+    },
+    {
+     "w": "them",
+     "f": 192
+    }
+   ]
+  },
+  {
+   "id": "ln2",
+   "scene": "learned",
+   "from": 7879,
+   "local": 242,
+   "dur": 134,
+   "src": "vo/ln2.mp3",
+   "text": "And we kept a blind test set we never tuned on, so our numbers stay honest.",
+   "phrases": [
+    {
+     "text": "And we kept a blind test set we never tuned on,",
+     "start": 0.075,
+     "end": 2.561
+    },
+    {
+     "text": "so our numbers stay honest.",
+     "start": 2.562,
+     "end": 4.075
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "f": 2
+    },
+    {
+     "w": "we",
+     "f": 6
+    },
+    {
+     "w": "kept",
+     "f": 9
+    },
+    {
+     "w": "a",
+     "f": 17
+    },
+    {
+     "w": "blind",
+     "f": 19
+    },
+    {
+     "w": "test",
+     "f": 31
+    },
+    {
+     "w": "set",
+     "f": 42
+    },
+    {
+     "w": "we",
+     "f": 48
+    },
+    {
+     "w": "never",
+     "f": 51
+    },
+    {
+     "w": "tuned",
+     "f": 58
+    },
+    {
+     "w": "on",
+     "f": 68
+    },
+    {
+     "w": "so",
+     "f": 77
+    },
+    {
+     "w": "our",
+     "f": 85
+    },
+    {
+     "w": "numbers",
+     "f": 88
+    },
+    {
+     "w": "stay",
+     "f": 98
+    },
+    {
+     "w": "honest",
+     "f": 106
+    }
+   ]
+  },
+  {
+   "id": "cl1",
+   "scene": "close",
+   "from": 8033,
+   "local": 22,
+   "dur": 162,
+   "src": "vo/cl1.mp3",
+   "text": "GigCheck. Before you say yes: is it real, and is it worth it?",
+   "phrases": [
+    {
+     "text": "GigCheck.",
+     "start": 0.067,
+     "end": 1.05
+    },
+    {
+     "text": "Before you say yes: is it real, and is it worth it?",
+     "start": 1.051,
+     "end": 5.0
+    }
+   ],
+   "words": [
+    {
+     "w": "GigCheck",
+     "f": 2
+    },
+    {
+     "w": "Before",
+     "f": 32
+    },
+    {
+     "w": "you",
+     "f": 43
+    },
+    {
+     "w": "say",
+     "f": 45
+    },
+    {
+     "w": "yes",
+     "f": 55
+    },
+    {
+     "w": "is",
+     "f": 83
+    },
+    {
+     "w": "it",
+     "f": 87
+    },
+    {
+     "w": "real",
+     "f": 92
+    },
+    {
+     "w": "and",
+     "f": 120
+    },
+    {
+     "w": "is",
+     "f": 128
+    },
+    {
+     "w": "it",
+     "f": 132
+    },
+    {
+     "w": "worth",
+     "f": 135
+    },
+    {
+     "w": "it",
+     "f": 143
+    }
+   ]
+  }
+ ],
+ "zh": [
+  {
+   "from": 3042,
+   "to": 3267,
+   "text": "\u3010\u88dc\u7fd2\u500b\u6848\u3011\u4e2d\u4e09\u6578\u5b78\uff0c\u6bcf\u661f\u671f\u5169\u5802\uff0c\u6bcf\u58021.5\u5c0f\u6642\uff0c\u6bcf\u5802$150\u3002"
+  },
+  {
+   "from": 4837,
+   "to": 5017,
+   "text": "\u7b54\u61c9\u4e4b\u524d\uff0c\u9a57\u4e00\u9a57\uff1a\u4fc2\u54aa\u771f\uff1f\u503c\u5514\u503c\uff1f"
+  },
+  {
+   "from": 5007,
+   "to": 5157,
+   "text": "\u672a\u767c\u73fe\u4e3b\u8981\u8b66\u865f \u00b7 \u771f\u5be6\u6642\u85aa HK$37.8/\u5c0f\u6642"
+  },
+  {
+   "from": 8035,
+   "to": 8215,
+   "text": "GigCheck \u517c\u8077\u9a57\u8eab \u00b7 \u7b54\u61c9\u4e4b\u524d\uff0c\u9a57\u4e00\u9a57\u3002"
+  }
+ ]
+}

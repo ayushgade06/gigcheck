@@ -1,0 +1,139 @@
+{
+ "spoken": "It matters. By September 2025, Hong Kong police had recorded seventeen hundred and eleven scam cases involving university students, with a hundred and eighty million dollars lost.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 12.48,
+ "words": [
+  {
+   "t": 0.075,
+   "d": 0.1125,
+   "w": "It"
+  },
+  {
+   "t": 0.1875,
+   "d": 0.7875,
+   "w": "matters"
+  },
+  {
+   "t": 1.3625,
+   "d": 0.175,
+   "w": "By"
+  },
+  {
+   "t": 1.55,
+   "d": 1.55,
+   "w": "September 2025"
+  },
+  {
+   "t": 3.475,
+   "d": 0.1875,
+   "w": "Hong"
+  },
+  {
+   "t": 3.6625,
+   "d": 0.3,
+   "w": "Kong"
+  },
+  {
+   "t": 3.9625,
+   "d": 0.3875,
+   "w": "police"
+  },
+  {
+   "t": 4.3625,
+   "d": 0.1625,
+   "w": "had"
+  },
+  {
+   "t": 4.5375,
+   "d": 0.5125,
+   "w": "recorded"
+  },
+  {
+   "t": 5.0625,
+   "d": 0.55,
+   "w": "seventeen"
+  },
+  {
+   "t": 5.6125,
+   "d": 0.425,
+   "w": "hundred"
+  },
+  {
+   "t": 6.05,
+   "d": 0.1625,
+   "w": "and"
+  },
+  {
+   "t": 6.225,
+   "d": 0.4125,
+   "w": "eleven"
+  },
+  {
+   "t": 6.65,
+   "d": 0.35,
+   "w": "scam"
+  },
+  {
+   "t": 7.0125,
+   "d": 0.5,
+   "w": "cases"
+  },
+  {
+   "t": 7.575,
+   "d": 0.5125,
+   "w": "involving"
+  },
+  {
+   "t": 8.1,
+   "d": 0.5375,
+   "w": "university"
+  },
+  {
+   "t": 8.65,
+   "d": 0.4875,
+   "w": "students"
+  },
+  {
+   "t": 9.4875,
+   "d": 0.125,
+   "w": "with"
+  },
+  {
+   "t": 9.625,
+   "d": 0.025,
+   "w": "a"
+  },
+  {
+   "t": 9.6625,
+   "d": 0.5125,
+   "w": "hundred"
+  },
+  {
+   "t": 10.1875,
+   "d": 0.25,
+   "w": "and"
+  },
+  {
+   "t": 10.575,
+   "d": 0.2375,
+   "w": "eighty"
+  },
+  {
+   "t": 10.825,
+   "d": 0.3875,
+   "w": "million"
+  },
+  {
+   "t": 11.225,
+   "d": 0.375,
+   "w": "dollars"
+  },
+  {
+   "t": 11.6125,
+   "d": 0.5,
+   "w": "lost"
+  }
+ ],
+ "hash": "35b7804b4f"
+}

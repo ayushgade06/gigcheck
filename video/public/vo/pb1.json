@@ -1,0 +1,44 @@
+{
+ "spoken": "Two messages arrive on the same day.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 2.76,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.2,
+   "w": "Two"
+  },
+  {
+   "t": 0.2875,
+   "d": 0.525,
+   "w": "messages"
+  },
+  {
+   "t": 0.875,
+   "d": 0.4875,
+   "w": "arrive"
+  },
+  {
+   "t": 1.4375,
+   "d": 0.0875,
+   "w": "on"
+  },
+  {
+   "t": 1.5375,
+   "d": 0.0875,
+   "w": "the"
+  },
+  {
+   "t": 1.6375,
+   "d": 0.3875,
+   "w": "same"
+  },
+  {
+   "t": 2.0375,
+   "d": 0.3625,
+   "w": "day"
+  }
+ ],
+ "hash": "909f7d92b9"
+}

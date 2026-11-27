@@ -1,0 +1,84 @@
+{
+ "spoken": "Claude only extracts facts, like pay, hours and costs, plus exact quotes from the message.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 6.84,
+ "words": [
+  {
+   "t": 0.1,
+   "d": 0.3125,
+   "w": "Claude"
+  },
+  {
+   "t": 0.525,
+   "d": 0.2875,
+   "w": "only"
+  },
+  {
+   "t": 0.825,
+   "d": 0.525,
+   "w": "extracts"
+  },
+  {
+   "t": 1.3625,
+   "d": 0.425,
+   "w": "facts"
+  },
+  {
+   "t": 2.0125,
+   "d": 0.2375,
+   "w": "like"
+  },
+  {
+   "t": 2.2625,
+   "d": 0.4125,
+   "w": "pay"
+  },
+  {
+   "t": 3.1625,
+   "d": 0.4625,
+   "w": "hours"
+  },
+  {
+   "t": 3.625,
+   "d": 0.1375,
+   "w": "and"
+  },
+  {
+   "t": 3.7625,
+   "d": 0.55,
+   "w": "costs"
+  },
+  {
+   "t": 4.7,
+   "d": 0.25,
+   "w": "plus"
+  },
+  {
+   "t": 4.9625,
+   "d": 0.3875,
+   "w": "exact"
+  },
+  {
+   "t": 5.3625,
+   "d": 0.3375,
+   "w": "quotes"
+  },
+  {
+   "t": 5.7125,
+   "d": 0.1375,
+   "w": "from"
+  },
+  {
+   "t": 5.8625,
+   "d": 0.0625,
+   "w": "the"
+  },
+  {
+   "t": 5.925,
+   "d": 0.575,
+   "w": "message"
+  }
+ ],
+ "hash": "79e19b5a81"
+}

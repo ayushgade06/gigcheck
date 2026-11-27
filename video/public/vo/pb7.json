@@ -1,0 +1,64 @@
+{
+ "spoken": "And more and more, the scam arrives looking like a job.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 3.696,
+ "words": [
+  {
+   "t": 0.075,
+   "d": 0.125,
+   "w": "And"
+  },
+  {
+   "t": 0.2,
+   "d": 0.375,
+   "w": "more"
+  },
+  {
+   "t": 0.575,
+   "d": 0.1,
+   "w": "and"
+  },
+  {
+   "t": 0.6875,
+   "d": 0.45,
+   "w": "more"
+  },
+  {
+   "t": 1.375,
+   "d": 0.0875,
+   "w": "the"
+  },
+  {
+   "t": 1.475,
+   "d": 0.4125,
+   "w": "scam"
+  },
+  {
+   "t": 1.9,
+   "d": 0.4875,
+   "w": "arrives"
+  },
+  {
+   "t": 2.4,
+   "d": 0.25,
+   "w": "looking"
+  },
+  {
+   "t": 2.6625,
+   "d": 0.15,
+   "w": "like"
+  },
+  {
+   "t": 2.825,
+   "d": 0.0625,
+   "w": "a"
+  },
+  {
+   "t": 2.9,
+   "d": 0.425,
+   "w": "job"
+  }
+ ],
+ "hash": "c102b15257"
+}

@@ -1,0 +1,89 @@
+{
+ "spoken": "What we learned: version one's biggest problem was false alarms, not misses. Version two fixed them.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 7.056,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.125,
+   "w": "What"
+  },
+  {
+   "t": 0.225,
+   "d": 0.1125,
+   "w": "we"
+  },
+  {
+   "t": 0.3375,
+   "d": 0.4375,
+   "w": "learned"
+  },
+  {
+   "t": 1.3375,
+   "d": 0.3625,
+   "w": "version"
+  },
+  {
+   "t": 1.7125,
+   "d": 0.3375,
+   "w": "one's"
+  },
+  {
+   "t": 2.0625,
+   "d": 0.4,
+   "w": "biggest"
+  },
+  {
+   "t": 2.4625,
+   "d": 0.3875,
+   "w": "problem"
+  },
+  {
+   "t": 2.8625,
+   "d": 0.175,
+   "w": "was"
+  },
+  {
+   "t": 3.0375,
+   "d": 0.3,
+   "w": "false"
+  },
+  {
+   "t": 3.35,
+   "d": 0.6375,
+   "w": "alarms"
+  },
+  {
+   "t": 4.15,
+   "d": 0.2625,
+   "w": "not"
+  },
+  {
+   "t": 4.425,
+   "d": 0.6125,
+   "w": "misses"
+  },
+  {
+   "t": 5.4,
+   "d": 0.45,
+   "w": "Version"
+  },
+  {
+   "t": 5.8625,
+   "d": 0.25,
+   "w": "two"
+  },
+  {
+   "t": 6.125,
+   "d": 0.2875,
+   "w": "fixed"
+  },
+  {
+   "t": 6.4125,
+   "d": 0.275,
+   "w": "them"
+  }
+ ],
+ "hash": "ecd1d2e661"
+}

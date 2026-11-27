@@ -1,0 +1,64 @@
+{
+ "spoken": "GigCheck is bilingual. Messages can be English, Chinese, or a mix.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 5.496,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.575,
+   "w": "GigCheck"
+  },
+  {
+   "t": 0.75,
+   "d": 0.1875,
+   "w": "is"
+  },
+  {
+   "t": 0.95,
+   "d": 0.7125,
+   "w": "bilingual"
+  },
+  {
+   "t": 2.05,
+   "d": 0.6125,
+   "w": "Messages"
+  },
+  {
+   "t": 2.6625,
+   "d": 0.15,
+   "w": "can"
+  },
+  {
+   "t": 2.825,
+   "d": 0.1875,
+   "w": "be"
+  },
+  {
+   "t": 3.025,
+   "d": 0.525,
+   "w": "English"
+  },
+  {
+   "t": 3.5625,
+   "d": 0.6625,
+   "w": "Chinese"
+  },
+  {
+   "t": 4.4125,
+   "d": 0.175,
+   "w": "or"
+  },
+  {
+   "t": 4.6,
+   "d": 0.0375,
+   "w": "a"
+  },
+  {
+   "t": 4.6375,
+   "d": 0.5,
+   "w": "mix"
+  }
+ ],
+ "hash": "8710f1cd35"
+}

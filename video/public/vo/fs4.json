@@ -1,0 +1,69 @@
+{
+ "spoken": "The plan: free for students, shared through university careers and student-affairs offices.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 5.976,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.0625,
+   "w": "The"
+  },
+  {
+   "t": 0.1625,
+   "d": 0.475,
+   "w": "plan"
+  },
+  {
+   "t": 1.1125,
+   "d": 0.225,
+   "w": "free"
+  },
+  {
+   "t": 1.35,
+   "d": 0.1375,
+   "w": "for"
+  },
+  {
+   "t": 1.5,
+   "d": 0.5,
+   "w": "students"
+  },
+  {
+   "t": 2.25,
+   "d": 0.425,
+   "w": "shared"
+  },
+  {
+   "t": 2.675,
+   "d": 0.1875,
+   "w": "through"
+  },
+  {
+   "t": 2.8625,
+   "d": 0.5875,
+   "w": "university"
+  },
+  {
+   "t": 3.4625,
+   "d": 0.6125,
+   "w": "careers"
+  },
+  {
+   "t": 4.0875,
+   "d": 0.1875,
+   "w": "and"
+  },
+  {
+   "t": 4.2875,
+   "d": 0.675,
+   "w": "student-affairs"
+  },
+  {
+   "t": 4.975,
+   "d": 0.65,
+   "w": "offices"
+  }
+ ],
+ "hash": "35ccb53ff4"
+}

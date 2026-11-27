@@ -1,0 +1,64 @@
+{
+ "spoken": "One offers easy money: eight hundred dollars a day, no interview.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 4.488,
+ "words": [
+  {
+   "t": 0.075,
+   "d": 0.2875,
+   "w": "One"
+  },
+  {
+   "t": 0.375,
+   "d": 0.475,
+   "w": "offers"
+  },
+  {
+   "t": 0.925,
+   "d": 0.275,
+   "w": "easy"
+  },
+  {
+   "t": 1.2125,
+   "d": 0.4,
+   "w": "money"
+  },
+  {
+   "t": 2.2125,
+   "d": 0.15,
+   "w": "eight"
+  },
+  {
+   "t": 2.375,
+   "d": 0.325,
+   "w": "hundred"
+  },
+  {
+   "t": 2.7125,
+   "d": 0.3125,
+   "w": "dollars"
+  },
+  {
+   "t": 3.0375,
+   "d": 0.05,
+   "w": "a"
+  },
+  {
+   "t": 3.0875,
+   "d": 0.325,
+   "w": "day"
+  },
+  {
+   "t": 3.425,
+   "d": 0.2,
+   "w": "no"
+  },
+  {
+   "t": 3.6375,
+   "d": 0.5,
+   "w": "interview"
+  }
+ ],
+ "hash": "ee006e30ec"
+}

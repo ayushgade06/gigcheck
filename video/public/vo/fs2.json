@@ -1,0 +1,114 @@
+{
+ "spoken": "A typical answer takes about three seconds. There are no accounts, nothing is stored, and message text never reaches the logs.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 7.824,
+ "words": [
+  {
+   "t": 0.0875,
+   "d": 0.0625,
+   "w": "A"
+  },
+  {
+   "t": 0.1625,
+   "d": 0.5125,
+   "w": "typical"
+  },
+  {
+   "t": 0.6875,
+   "d": 0.3625,
+   "w": "answer"
+  },
+  {
+   "t": 1.05,
+   "d": 0.3,
+   "w": "takes"
+  },
+  {
+   "t": 1.3625,
+   "d": 0.275,
+   "w": "about"
+  },
+  {
+   "t": 1.6375,
+   "d": 0.3,
+   "w": "three"
+  },
+  {
+   "t": 1.95,
+   "d": 0.625,
+   "w": "seconds"
+  },
+  {
+   "t": 2.975,
+   "d": 0.1125,
+   "w": "There"
+  },
+  {
+   "t": 3.0875,
+   "d": 0.075,
+   "w": "are"
+  },
+  {
+   "t": 3.1625,
+   "d": 0.225,
+   "w": "no"
+  },
+  {
+   "t": 3.3875,
+   "d": 0.5125,
+   "w": "accounts"
+  },
+  {
+   "t": 4.1375,
+   "d": 0.3375,
+   "w": "nothing"
+  },
+  {
+   "t": 4.475,
+   "d": 0.1,
+   "w": "is"
+  },
+  {
+   "t": 4.5875,
+   "d": 0.4375,
+   "w": "stored"
+  },
+  {
+   "t": 5.1875,
+   "d": 0.1625,
+   "w": "and"
+  },
+  {
+   "t": 5.35,
+   "d": 0.475,
+   "w": "message"
+  },
+  {
+   "t": 5.8375,
+   "d": 0.3375,
+   "w": "text"
+  },
+  {
+   "t": 6.1875,
+   "d": 0.35,
+   "w": "never"
+  },
+  {
+   "t": 6.5375,
+   "d": 0.2875,
+   "w": "reaches"
+  },
+  {
+   "t": 6.8375,
+   "d": 0.0875,
+   "w": "the"
+  },
+  {
+   "t": 6.9375,
+   "d": 0.525,
+   "w": "logs"
+  }
+ ],
+ "hash": "44b734bab7"
+}

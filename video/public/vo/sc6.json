@@ -1,0 +1,144 @@
+{
+ "spoken": "Letting others move money through your account makes you a money mule. Money laundering carries up to fourteen years in jail, and a five million dollar fine.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+0%",
+ "duration": 9.48,
+ "words": [
+  {
+   "t": 0.0625,
+   "d": 0.2875,
+   "w": "Letting"
+  },
+  {
+   "t": 0.3625,
+   "d": 0.35,
+   "w": "others"
+  },
+  {
+   "t": 0.725,
+   "d": 0.3125,
+   "w": "move"
+  },
+  {
+   "t": 1.05,
+   "d": 0.3625,
+   "w": "money"
+  },
+  {
+   "t": 1.425,
+   "d": 0.2,
+   "w": "through"
+  },
+  {
+   "t": 1.6375,
+   "d": 0.125,
+   "w": "your"
+  },
+  {
+   "t": 1.7625,
+   "d": 0.4125,
+   "w": "account"
+  },
+  {
+   "t": 2.1875,
+   "d": 0.25,
+   "w": "makes"
+  },
+  {
+   "t": 2.45,
+   "d": 0.1125,
+   "w": "you"
+  },
+  {
+   "t": 2.575,
+   "d": 0.05,
+   "w": "a"
+  },
+  {
+   "t": 2.625,
+   "d": 0.3375,
+   "w": "money"
+  },
+  {
+   "t": 2.9625,
+   "d": 0.425,
+   "w": "mule"
+  },
+  {
+   "t": 3.7625,
+   "d": 0.2875,
+   "w": "Money"
+  },
+  {
+   "t": 4.0625,
+   "d": 0.4625,
+   "w": "laundering"
+  },
+  {
+   "t": 4.5375,
+   "d": 0.375,
+   "w": "carries"
+  },
+  {
+   "t": 4.925,
+   "d": 0.15,
+   "w": "up"
+  },
+  {
+   "t": 5.0875,
+   "d": 0.0875,
+   "w": "to"
+  },
+  {
+   "t": 5.175,
+   "d": 0.5375,
+   "w": "fourteen"
+  },
+  {
+   "t": 5.725,
+   "d": 0.2875,
+   "w": "years"
+  },
+  {
+   "t": 6.025,
+   "d": 0.1,
+   "w": "in"
+  },
+  {
+   "t": 6.125,
+   "d": 0.45,
+   "w": "jail"
+  },
+  {
+   "t": 6.9875,
+   "d": 0.2375,
+   "w": "and"
+  },
+  {
+   "t": 7.3125,
+   "d": 0.05,
+   "w": "a"
+  },
+  {
+   "t": 7.375,
+   "d": 0.5375,
+   "w": "five"
+  },
+  {
+   "t": 7.925,
+   "d": 0.4625,
+   "w": "million"
+  },
+  {
+   "t": 8.3875,
+   "d": 0.2875,
+   "w": "dollar"
+  },
+  {
+   "t": 8.6875,
+   "d": 0.425,
+   "w": "fine"
+  }
+ ],
+ "hash": "2caff11f6b"
+}
